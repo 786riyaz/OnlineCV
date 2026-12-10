@@ -802,6 +802,122 @@
         "Responsive desktop and mobile layout"
       ],
       "imageFallback": "Netflix-Style Self-Hosted Video Streaming Platform"
+    },
+    {
+      "id": "sazz-world-demo",
+      "name": "Sazz World Demo",
+      "category": "Order Booking",
+      "summary": "A order booking app for a local business with product catalog, order management, staff management, customer database and WhatsApp integration.",
+      "creds": "UserName :: admin |||| Password :: Admin@12345",
+      "description": "",
+      "technologies": [
+        "Web Socket",
+        "Render",
+        "PWA"
+      ],
+      "images": [
+        "images/Freelance_Projects/Sazz_World_Restaurant/00_Render_Instance_Loading.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/01_Login_Screen.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/02_Dashboard_Page.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_3.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Voice_Order_Booking.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/05_Orders.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/06_Live_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/06_Live_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/07_Kitchen.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/08_Customer_Display.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/09_Customer.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/10_Closing_Report.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/12_Staff.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/13_Activity_Logs.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_Mail_Received.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Dislpay_Settings.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Global_Search.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Keyboard_Shortcut.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/17_PWA_Installation.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Activity_Logs.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_New_Order.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Settings.png"
+      ],
+      "videos": [],
+      "links": [
+        {
+          "label": "Demo App",
+          "url": "https://sazz-world.vercel.app"
+        }
+      ],
+      "highlights": [
+        "Habit tracking",
+        "Dashboard analytics",
+        "Setup flow"
+      ],
+      "imageFallback": "Daily Habit Tracker"
+    },
+    {
+      "id": "sazz-world",
+      "name": "Sazz World",
+      "category": "Order Booking",
+      "summary": "A order booking app for a local business with product catalog, order management, staff management, customer database and WhatsApp integration.",
+      "creds": "UserName :: viewer |||| Password :: View@12345",
+      "description": "",
+      "technologies": [
+        "Web Socket",
+        "Render",
+        "PWA"
+      ],
+      "images": [
+        "images/Freelance_Projects/Sazz_World_Restaurant/00_Render_Instance_Loading.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/01_Login_Screen.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/02_Dashboard_Page.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_3.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/04_Voice_Order_Booking.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/05_Orders.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/06_Live_Order_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/06_Live_Order_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/07_Kitchen.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/08_Customer_Display.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/09_Customer.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/10_Closing_Report.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/12_Staff.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/13_Activity_Logs.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_1.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_2.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_Mail_Received.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Dislpay_Settings.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Global_Search.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/16_Keyboard_Shortcut.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/17_PWA_Installation.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Activity_Logs.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_New_Order.png",
+        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Settings.png"
+      ],
+      "videos": [],
+      "links": [
+        {
+          "label": "View Actual App",
+          "url": "https://sazz-world.onrender.com"
+        }
+      ],
+      "highlights": [
+        "Habit tracking",
+        "Dashboard analytics",
+        "Setup flow"
+      ],
+      "imageFallback": "Daily Habit Tracker"
     }
   ]
 }
