@@ -1,153 +1,122 @@
-// Animations
-AOS.init({
-  anchorPlacement: 'top-left',
-  duration: 1000
-});
+// Scroll animations
+if (window.AOS) {
+  AOS.init({ duration: 700, once: true, offset: 40, easing: 'ease-out-cubic' });
+}
 
-document.addEventListener('DOMContentLoaded', () => {
-  const header = document.querySelector('.site-header');
-  const navLinks = Array.from(document.querySelectorAll('.site-nav .nav-link[href^="#"]'));
-  const backToTop = document.getElementById('backToTop');
-  const themeToggle = document.getElementById('themeToggle');
+document.addEventListener('DOMContentLoaded', function () {
+  var root = document.documentElement;
+  var header = document.querySelector('.site-header');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav .nav-link[href^="#"]'));
+  var backToTop = document.getElementById('backToTop');
+  var themeToggle = document.getElementById('themeToggle');
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
 
-  // Theme Management
-  const initTheme = () => {
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    document.documentElement.setAttribute('data-theme', savedTheme);
-    updateThemeIcon(savedTheme);
-  };
-
-  const updateThemeIcon = (theme) => {
-    if (themeToggle) {
-      const icon = themeToggle.querySelector('i');
-      if (theme === 'dark') {
-        icon.classList.remove('fa-moon');
-        icon.classList.add('fa-sun');
-      } else {
-        icon.classList.remove('fa-sun');
-        icon.classList.add('fa-moon');
-      }
-    }
-  };
-
-  const toggleTheme = () => {
-    const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
-    const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
-    updateThemeIcon(newTheme);
-  };
-
-  initTheme();
+  /* ---------- Theme (dark by default, choice is remembered) ---------- */
+  function updateThemeIcon(theme) {
+    if (!themeToggle) return;
+    var icon = themeToggle.querySelector('i');
+    // show the icon of the theme you will switch TO
+    icon.className = theme === 'dark' ? 'fas fa-sun' : 'fas fa-moon';
+    themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#090d1a' : '#f3f5fb');
+  }
+  updateThemeIcon(root.getAttribute('data-theme') || 'dark');
 
   if (themeToggle) {
-    themeToggle.addEventListener('click', toggleTheme);
+    themeToggle.addEventListener('click', function () {
+      var next = (root.getAttribute('data-theme') || 'dark') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      updateThemeIcon(next);
+    });
   }
 
+  /* ---------- Mobile menu ---------- */
+  function setMenu(open) {
+    if (!siteNav || !navToggle) return;
+    siteNav.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.querySelector('i').className = open ? 'fas fa-times' : 'fas fa-bars';
+  }
+  if (navToggle) {
+    navToggle.addEventListener('click', function () { setMenu(!siteNav.classList.contains('open')); });
+    siteNav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('click', function (e) {
+      if (siteNav.classList.contains('open') && !e.target.closest('.header-inner')) setMenu(false);
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth >= 992) setMenu(false); });
+  }
+
+  /* ---------- Header shadow on scroll ---------- */
   if (header) {
-    const toggleHeaderState = () => {
-      header.classList.toggle('scrolled', window.scrollY > 40);
-    };
+    var toggleHeaderState = function () { header.classList.toggle('scrolled', window.scrollY > 10); };
     toggleHeaderState();
     window.addEventListener('scroll', toggleHeaderState, { passive: true });
   }
 
-  if (navLinks.length) {
-    const sections = navLinks
-      .map((link) => {
-        const href = link.getAttribute('href');
-        if (!href || href === '#' || href.startsWith('http')) return null;
-        const section = document.querySelector(href);
-        return section && section.id ? section : null;
-      })
-      .filter(Boolean);
+  /* ---------- Active nav link while scrolling ---------- */
+  if (navLinks.length && 'IntersectionObserver' in window) {
+    var sections = navLinks.map(function (link) {
+      var s = document.querySelector(link.getAttribute('href'));
+      return s && s.id ? s : null;
+    }).filter(Boolean);
 
-    const activateLink = (id) => {
-      navLinks.forEach((link) => {
-        if (link.getAttribute('href') === `#${id}`) {
-          link.classList.add('active');
-        } else {
-          link.classList.remove('active');
-        }
-      });
+    var activateLink = function (id) {
+      navLinks.forEach(function (link) { link.classList.toggle('active', link.getAttribute('href') === '#' + id); });
     };
-
     if (sections.length) {
       activateLink(sections[0].id);
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((entry) => entry.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-
-          if (visible.length) {
-            activateLink(visible[0].target.id);
-          }
-        },
-        {
-          rootMargin: '-45% 0px -55% 0px',
-          threshold: [0.05, 0.2, 0.6]
-        }
-      );
-
-      sections.forEach((section) => observer.observe(section));
+      var observer = new IntersectionObserver(function (entries) {
+        var visible = entries.filter(function (e) { return e.isIntersecting; })
+          .sort(function (a, b) { return b.intersectionRatio - a.intersectionRatio; });
+        if (visible.length) activateLink(visible[0].target.id);
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: [0.05, 0.2, 0.6] });
+      sections.forEach(function (s) { observer.observe(s); });
     }
   }
 
+  /* ---------- Back to top ---------- */
   if (backToTop) {
-    const toggleBackToTop = () => {
-      if (window.scrollY > 400) {
-        backToTop.classList.add('show');
-      } else {
-        backToTop.classList.remove('show');
-      }
-    };
-
+    var toggleBackToTop = function () { backToTop.classList.toggle('show', window.scrollY > 500); };
     toggleBackToTop();
     window.addEventListener('scroll', toggleBackToTop, { passive: true });
-
-    backToTop.addEventListener('click', (event) => {
-      event.preventDefault();
+    backToTop.addEventListener('click', function (e) {
+      e.preventDefault();
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
 
-  const contactForms = Array.from(document.querySelectorAll('form[action*="formspree"]'));
-  if (contactForms.length) {
-    contactForms.forEach((form) => {
-      const status = document.createElement('div');
-      status.className = 'form-status text-muted';
-      status.setAttribute('role', 'status');
-      form.appendChild(status);
+  /* ---------- Contact form (Formspree, no page reload) ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('form[action*="formspree"]'), function (form) {
+    var status = document.createElement('div');
+    status.className = 'form-status';
+    status.setAttribute('role', 'status');
+    form.appendChild(status);
 
-      form.addEventListener('submit', async (event) => {
-        event.preventDefault();
-        status.textContent = 'Sending...';
-        status.className = 'form-status text-muted';
-
-        const formData = new FormData(form);
-
-        try {
-          const response = await fetch(form.getAttribute('action'), {
-            method: form.getAttribute('method') || 'POST',
-            headers: { Accept: 'application/json' },
-            body: formData
-          });
-
-          if (response.ok) {
-            status.textContent = 'Thanks! I will get back to you shortly.';
-            status.className = 'form-status text-success';
-            form.reset();
-          } else {
-            status.textContent = 'Oops, something went wrong. Please email me directly.';
-            status.className = 'form-status text-danger';
-          }
-        } catch (error) {
-          status.textContent = 'Network error. Please try again later.';
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      status.textContent = 'Sending...';
+      status.className = 'form-status';
+      fetch(form.getAttribute('action'), {
+        method: form.getAttribute('method') || 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form)
+      }).then(function (response) {
+        if (response.ok) {
+          status.textContent = 'Thanks! I will get back to you shortly.';
+          status.className = 'form-status text-success';
+          form.reset();
+        } else {
+          status.textContent = 'Oops, something went wrong. Please email me directly.';
           status.className = 'form-status text-danger';
         }
+      }).catch(function () {
+        status.textContent = 'Network error. Please try again later.';
+        status.className = 'form-status text-danger';
       });
     });
-  }
+  });
 });
