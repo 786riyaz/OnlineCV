@@ -444,6 +444,7 @@
       "name": "Smart City Project",
       "category": "IoT",
       "group": "IoT",
+      "award": "First Prize",
       "summary": "Smart city automation project with sensor-based monitoring and real-time data collection, with demonstration videos.",
       "description": "An IoT-based smart city showcase for parking, water management, waste management, and street lighting solutions.",
       "technologies": [
@@ -463,7 +464,16 @@
         "images/Freelance_Projects/Smart_City/03_Smart_Waste_Management.mp4",
         "images/Freelance_Projects/Smart_City/04_Smart_Street_Light.mp4"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "View presentation",
+          "url": "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2F786riyaz.github.io%2FOnlineCV%2Fimages%2FFreelance_Projects%2FSmart_City%2F00_Smart_City-Technothon_PPT.pptx"
+        },
+        {
+          "label": "Download PPT",
+          "url": "images/Freelance_Projects/Smart_City/00_Smart_City-Technothon_PPT.pptx"
+        }
+      ],
       "highlights": [
         "Smart automation solutions",
         "Sensor-based monitoring",

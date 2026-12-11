@@ -24,6 +24,51 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   updateThemeIcon(root.getAttribute('data-theme') || 'dark');
 
+  // While the visitor has not picked a theme themselves, follow the device setting live
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: light)');
+    var onSystemChange = function (e) {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (err) {}
+      if (saved) return;
+      var t = e.matches ? 'light' : 'dark';
+      root.setAttribute('data-theme', t);
+      updateThemeIcon(t);
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onSystemChange);
+    else if (mq.addListener) mq.addListener(onSystemChange);
+  }
+
+  /* ---------- Hero badge, stat chips and PDF link come from site_configuration.json ---------- */
+  var heroBadge = document.getElementById('heroBadge');
+  var heroStats = document.getElementById('heroStats');
+  var pdfLink = document.getElementById('downloadPdf');
+  if (heroBadge || heroStats || pdfLink) {
+    fetch('site_configuration.json')
+      .then(function (r) { return r.json(); })
+      .then(function (cfg) {
+        var hero = cfg.hero || {};
+        if (heroBadge && hero.badge) {
+          if (hero.badge.show === false) heroBadge.style.display = 'none';
+          else if (hero.badge.text) heroBadge.querySelector('.badge-text').textContent = hero.badge.text;
+        }
+        if (heroStats && Array.isArray(hero.stats)) {
+          if (!hero.stats.length) { heroStats.style.display = 'none'; }
+          else {
+            heroStats.innerHTML = '';
+            hero.stats.forEach(function (s) {
+              var li = document.createElement('li');
+              var b = document.createElement('b'); b.textContent = s.value;
+              li.appendChild(b); li.appendChild(document.createTextNode(s.label));
+              heroStats.appendChild(li);
+            });
+          }
+        }
+        if (pdfLink && cfg.resumePdf) pdfLink.setAttribute('href', cfg.resumePdf);
+      })
+      .catch(function () { /* keep the built-in defaults from index.html */ });
+  }
+
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
       var next = (root.getAttribute('data-theme') || 'dark') === 'dark' ? 'light' : 'dark';

@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "badge": {
+      "show": true,
+      "text": "Open to opportunities"
+    },
+    "stats": [
+      {
+        "value": "4 yrs",
+        "label": "at Streebo"
+      },
+      {
+        "value": "40%",
+        "label": "faster demo setup"
+      },
+      {
+        "value": "25%",
+        "label": "better bot precision"
+      }
+    ]
+  },
+  "resumePdf": "RiyazKhan_Pathan_Resume.pdf"
+}

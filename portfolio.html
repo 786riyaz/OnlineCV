@@ -33,10 +33,13 @@
     <style>[data-aos] { opacity: 1 !important; transform: none !important; }</style>
   </noscript>
   <script>
-    /* Apply saved theme before first paint (default: dark) */
+    /* Apply saved theme before first paint (default: device setting) */
     (function () {
-      var t = 'dark';
-      try { t = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {   // no saved choice: follow the device setting
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>

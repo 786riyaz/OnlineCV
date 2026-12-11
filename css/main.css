@@ -694,6 +694,20 @@ main:focus { outline: none; }
 .card.is-targeted { animation: targetGlow 2.4s ease; }
 @keyframes targetGlow { 0%, 60% { box-shadow: 0 0 0 3px var(--accent), 0 0 40px var(--accent); border-color: var(--accent); } 100% { box-shadow: none; } }
 
+
+/* ---------- Award ribbon / chip ---------- */
+.award-ribbon, .award-chip {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .28rem .75rem; border-radius: 999px;
+  background: linear-gradient(135deg, #fde68a, #f59e0b); color: #4a2a00;
+  font-size: .74rem; font-weight: 800; letter-spacing: .03em;
+  box-shadow: 0 6px 16px rgba(245, 158, 11, .4);
+}
+.award-ribbon i, .award-chip i { margin: 0; }
+.award-ribbon { position: absolute; top: 10px; left: 10px; z-index: 3; pointer-events: none; }
+.award-chip { margin-left: .4rem; vertical-align: middle; }
+.award-chip[hidden] { display: none; }
+
 /* ---------- Details popup ---------- */
 .detail-overlay { display: none; position: fixed; inset: 0; z-index: 1900; align-items: center; justify-content: center; padding: 1.25rem; background: rgba(4, 7, 16, .8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .detail-overlay.show { display: flex; }
@@ -839,19 +853,70 @@ body.lightbox-open { overflow: hidden; }
 :root[data-theme="dark"] .brand-mark { color: #0b1020; }
 :root[data-theme="dark"] .filter-btn.active .count { background: rgba(11, 16, 32, .18); color: #0b1020; }
 
-/* ---------- Print (PDF-friendly, always light) ---------- */
+/* ---------- Print / PDF (always light, compact, A4) ---------- */
+@page { size: A4; margin: 9mm 10mm; }
 @media print {
-  :root, :root[data-theme="dark"] {
-    --bg: #fff; --surface: #fff; --surface-2: #fff; --text: #000; --text-soft: #222; --muted: #444;
-    --border: #ccc; --shadow: none; --accent-ink: #1e1b8a;
+  :root, :root[data-theme="dark"], :root[data-theme="light"] {
+    --bg: #fff; --surface: #fff; --surface-2: #f6f7fb; --surface-3: #eceff7;
+    --text: #0f1629; --text-soft: #26304a; --muted: #4a5573;
+    --border: #d5d9e6; --border-strong: #b9bfd3; --shadow: none;
+    --accent: #4338ca; --accent-ink: #3730a3; --accent-soft: #eceafc; --accent-soft-2: #e0f2f6; --accent-2: #0e7490;
+    --success: #047857;
   }
-  body { background: #fff !important; }
-  [data-aos] { opacity: 1 !important; transform: none !important; }
-  .site-header, #backToTop, .theme-toggle-btn, .hero-actions, .header-social { display: none !important; }
+  html { font-size: 10px; scroll-behavior: auto; }
+  body { background: #fff !important; font-size: 8.6pt; line-height: 1.32; color: #0f1629; }
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .site-header, #backToTop, .skip-link, .theme-toggle-btn, .hero-actions, .header-social, .hero-eyebrow, .hero-bg,
+  .hero::before, .avatar::before, .timeline::before, .timeline-card::before, .d-print-none, footer { display: none !important; }
   .container { max-width: 100%; padding: 0; }
-  .panel, .section-panel, .hero { box-shadow: none !important; border-radius: 0; break-inside: avoid-page; padding: 1rem 0; border: 0; }
-  .hero { background: #fff !important; color: #000; }
-  .hero-bg, .hero::before, .avatar::before { display: none; }
-  .intro-title, .intro-subtitle, .hero-stats b, .hero-stats li { color: #000 !important; background: none; border-color: #ccc; }
-  .timeline-card { break-inside: avoid; }
+  .page-content { padding: 0; }
+  .resume-container { gap: 0; }
+  * { box-shadow: none !important; }
+  p, li { color: #26304a; }
+  p { margin-bottom: .35rem; }
+  /* justified paragraphs and bullet text in the PDF */
+  p, li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+  .intro-subtitle, .info-item span, .info-item small, .hero-stats li, .chip, .project-tag, .date-pill { text-align: left; hyphens: none; }
+  li + li { margin-top: .08rem; }
+
+  .hero { background: none !important; color: #0f1629; border: 0; border-radius: 0; margin-bottom: .4rem; }
+  .hero-inner { grid-template-columns: auto 1fr; gap: 14px; padding: 0 0 .5rem; border-bottom: 2px solid #4338ca; }
+  .avatar img { width: 62px; height: 62px; border: 2px solid #c7cbe6; }
+  .intro-title { margin: 0; font-size: 20pt; color: #0f1629 !important; }
+  .intro-subtitle { margin: .1rem 0 .3rem; font-size: 10.5pt; color: #26304a !important; }
+  .intro-subtitle span { color: #0e7490 !important; }
+  .hero-stats { margin: 0; gap: 6px; }
+  .hero-stats li { padding: 2px 9px; background: #f1f2fa !important; border: 1px solid #d5d9e6; color: #26304a !important; font-size: 7.5pt; border-radius: 8px; backdrop-filter: none; }
+  .hero-stats b { display: inline; margin-right: 4px; font-size: 9pt; color: #0f1629 !important; }
+
+  .panel, .section-panel { padding: .4rem 0 .1rem; margin: 0; border: 0; border-radius: 0; background: none; break-inside: auto; }
+  .section-heading { margin: 0 0 .3rem; font-size: 11.5pt; gap: 6px; break-after: avoid; }
+  .section-heading::before { width: 4px; }
+  .info-grid { grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: .45rem; }
+  .info-item { padding: 5px 7px; gap: 6px; border-radius: 8px; }
+  .info-item .ico { display: none; }
+  .info-item small { font-size: 6.5pt; }
+  .info-item span { font-size: 8pt; }
+  .skills-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .skill-group { padding: 4px 7px; border-radius: 8px; break-inside: avoid; }
+  .skill-group h3 { margin: 0 0 4px; font-size: 8.5pt; gap: 5px; }
+  .skill-group h3 i { width: 18px; height: 18px; font-size: 7pt; border-radius: 5px; }
+  .chips { gap: 3px; }
+  .chip { padding: 0 5px; font-size: 7pt; }
+  .timeline { padding-left: 0; gap: 4px; }
+  .timeline-card { border-radius: 8px; break-inside: avoid; background: #fff; }
+  .timeline-head { padding: 4px 9px 0 !important; }
+  .timeline-body { padding: 1px 9px 5px !important; }
+  .timeline-head .h5 { font-size: 9.4pt; }
+  .timeline-head .text-muted { font-size: 8pt; }
+  .date-pill { margin-bottom: 3px; padding: 0 7px; font-size: 7.5pt; }
+  .timeline-body p, .timeline-body li { font-size: 8pt; }
+  .project-tags { margin-bottom: 3px; }
+  .project-tag { padding: 0 6px; font-size: 6.3pt; }
+  .contact-line { margin-bottom: 3px; gap: 6px; font-size: 9pt; }
+  .contact-line .ico { width: 22px; height: 22px; border-radius: 6px; }
+  #academic-projects .timeline { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; }
+  #education .timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+  #contact { display: none !important; }  /* email + phone already appear in the header block */
+  a { color: #3730a3; }
 }

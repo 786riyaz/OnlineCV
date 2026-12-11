@@ -50,10 +50,13 @@
     <style>[data-aos] { opacity: 1 !important; transform: none !important; }</style>
   </noscript>
   <script>
-    /* Apply saved theme before first paint (default: dark) */
+    /* Apply saved theme before first paint (default: device setting) */
     (function () {
-      var t = 'dark';
-      try { t = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {   // no saved choice: follow the device setting
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
       document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
@@ -99,18 +102,18 @@
           </div>
           <div class="header-bio">
             <div data-aos="fade-up">
-              <span class="hero-eyebrow"><span class="dot"></span>Open to opportunities</span>
+              <span class="hero-eyebrow" id="heroBadge"><span class="dot"></span><span class="badge-text">Open to opportunities</span></span>
               <h2 class="intro-title">RiyazKhan Pathan</h2>
               <p class="intro-subtitle">Full-Stack Developer <span>•</span> Technical Consultant <span>•</span> Educator</p>
             </div>
-            <ul class="hero-stats" data-aos="fade-up" data-aos-delay="100">
+            <ul class="hero-stats" id="heroStats" data-aos="fade-up" data-aos-delay="100">
               <li><b>4 yrs</b>at Streebo</li>
               <li><b>40%</b>faster demo setup</li>
               <li><b>25%</b>better bot precision</li>
             </ul>
             <div class="hero-actions d-print-none" data-aos="fade-up" data-aos-delay="200">
               <a class="btn btn-info btn-lg" href="#contact"><i class="fas fa-paper-plane"></i>Contact Me</a>
-              <a class="btn btn-outline-light btn-lg" href="RiyazKhan_Pathan_Resume.pdf"><i class="fas fa-file-download"></i>Download PDF</a>
+              <a class="btn btn-outline-light btn-lg" id="downloadPdf" href="RiyazKhan_Pathan_Resume.pdf"><i class="fas fa-file-download"></i>Download PDF</a>
               <ul class="header-social">
                 <li><a href="https://twitter.com/RiyazPa93171959" title="Twitter" target="_blank" rel="noopener"><i class="fab fa-twitter"></i><span class="sr-only">Twitter</span></a></li>
                 <li><a href="https://www.instagram.com/riyazkhan.7.8.6/" title="Instagram" target="_blank" rel="noopener"><i class="fab fa-instagram"></i><span class="sr-only">Instagram</span></a></li>
@@ -185,7 +188,21 @@
       <section class="panel" id="experience">
         <h2 class="section-heading">Experience</h2>
         <div class="timeline">
-            <div class="timeline-card timeline-card-info" data-aos="fade-up" data-aos-delay="0">
+            <div class="timeline-card timeline-card-success" data-aos="fade-up" data-aos-delay="0">
+              <div class="timeline-head"><div class="h5">Freelance Full-Stack Developer <span class="text-muted h6">Self-employed</span></div></div>
+              <div class="timeline-body">
+                <div class="date-pill"><i class="far fa-calendar-alt"></i>July 2025 - Present</div>
+                <p><em>Technologies:</em> React, Next.js, Node.js, REST APIs, MySQL, MongoDB, Electron, OpenAI API</p>
+                <ul>
+                  <li><strong>Client Web Apps:</strong> Built and deployed business applications end to end, including a public ticketing app and multilingual admin portal for TOHFA, a restaurant ordering PWA for Sazz World (live orders, kitchen and customer displays, voice ordering), and a studio management admin for Kaya Yoga (members, schedules, revenue and analytics).</li>
+                  <li><strong>Business Websites:</strong> Designed and delivered responsive websites for Iram Wellness Zone, NV Mukhwas (with WhatsApp menu ordering) and a TV repair service.</li>
+                  <li><strong>AI &amp; Automation:</strong> Developed Hommer, an AI commerce chatbot for natural-language product search and recommendations.</li>
+                  <li><strong>Mobile &amp; Desktop:</strong> Shipped a habit and activity tracker as an Android app and an Electron desktop app for Windows.</li>
+                  <li><strong>Ownership:</strong> Handled requirements, UI, back end, database design and hosting for each project. <a href="portfolio.html#projects">See all projects <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline-card timeline-card-info" data-aos="fade-up" data-aos-delay="100">
               <div class="timeline-head"><div class="h5">Technical Consultant &amp; Educator <span class="text-muted h6">at Streebo</span></div></div>
               <div class="timeline-body">
                 <div class="date-pill"><i class="far fa-calendar-alt"></i>July 2021 - June 2025</div>

@@ -21,8 +21,21 @@ Static site for GitHub Pages: `index.html` (resume) and `portfolio.html` (projec
 | `description`, `highlights` | "Details" popup (intro text + key-feature list) |
 | `images`, `videos` | screenshots (carousel + viewer) and demo videos (popup) |
 | `technologies`, `links` | tags and buttons |
+| `award` | gold ribbon on the card and chip in the popup, e.g. `"award": "First Prize"` |
 | `credentials` | any number of demo logins: `[{ "role": "Admin", "username": "...", "password": "..." }]` |
 | `hints` / `hintsTitle` | list of example prompts shown as chips |
+
+## Edit the hero badge and stat chips
+Open `site_configuration.json`: set `hero.badge.show` to `false` to hide "Open to opportunities", change its text, or edit / empty the `hero.stats` list. `resumePdf` is the file the Download PDF button opens.
+
+## Resume PDF (automatic)
+`RiyazKhan_Pathan_Resume.pdf` is rebuilt by GitHub Actions (`.github/workflows/build-resume-pdf.yml`) whenever you push changes to `index.html`, `css/main.css` or `site_configuration.json`. It uses the print layout (2 pages, A4, always light). To build it yourself:
+
+    pip install playwright
+    python -m playwright install chromium   # one time; optional if Chrome/Edge is installed
+    python tools/build_resume_pdf.py
+
+Browser Ctrl+P on the resume page gives the same layout.
 
 ## Make the site faster (recommended)
 Screenshots are the heaviest part. Convert them to WebP (usually 60-80% smaller):
@@ -34,4 +47,4 @@ Screenshots are the heaviest part. Convert them to WebP (usually 60-80% smaller)
 Check the site, then (optionally) add `--delete-originals` to remove the old PNG/JPG files.
 
 ## Other files
-`og-image.png` (link preview image), `favicon.svg`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.
+`404.html` (branded not-found page), `og-image.png` (link preview image), `favicon.svg`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.
