@@ -28,14 +28,20 @@ Static site for GitHub Pages: `index.html` (resume) and `portfolio.html` (projec
 ## Edit the hero badge and stat chips
 Open `site_configuration.json`: set `hero.badge.show` to `false` to hide "Open to opportunities", change its text, or edit / empty the `hero.stats` list. `resumePdf` is the file the Download PDF button opens.
 
-## Resume PDF (automatic)
-`RiyazKhan_Pathan_Resume.pdf` is rebuilt by GitHub Actions (`.github/workflows/build-resume-pdf.yml`) whenever you push changes to `index.html`, `css/main.css` or `site_configuration.json`. It uses the print layout (2 pages, A4, always light). To build it yourself:
+## Resume: online + printed (hard copy)
+One source, two looks. On screen it is the modern website; when printed (Ctrl+P) or exported to PDF it switches to a classic
+one-column resume: centered header, grey section bars, Education and Skills first, justified text, Key Projects, Awards,
+and a last page with QR codes for the online resume and the portfolio (`images/qr-*.svg`).
 
-    pip install playwright
-    python -m playwright install chromium   # one time; optional if Chrome/Edge is installed
-    python tools/build_resume_pdf.py
+- Print order, header details (title, date of birth), Awards and the "Other small projects" line are in `index.html` and `site_configuration.json` (`print` block; set `showDateOfBirth` to `false` to hide the date of birth).
+- To keep something on the website but out of the printed copy, add the class `print-hide` to it.
+- `RiyazKhan_Pathan_Resume.pdf` is rebuilt by GitHub Actions (`.github/workflows/build-resume-pdf.yml`) whenever you push changes to `index.html`, `css/main.css` or `site_configuration.json`. To build it yourself:
 
-Browser Ctrl+P on the resume page gives the same layout.
+      pip install playwright
+      python -m playwright install chromium   # one time; optional if Chrome/Edge is installed
+      python tools/build_resume_pdf.py
+
+- If the site address changes, regenerate the QR codes: `pip install segno` then `python tools/make_qr_codes.py`.
 
 ## Make the site faster (recommended)
 Screenshots are the heaviest part. Convert them to WebP (usually 60-80% smaller):

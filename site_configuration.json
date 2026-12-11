@@ -19,5 +19,10 @@
       }
     ]
   },
-  "resumePdf": "RiyazKhan_Pathan_Resume.pdf"
+  "resumePdf": "RiyazKhan_Pathan_Resume.pdf",
+  "print": {
+    "title": "Technical Consultant",
+    "showDateOfBirth": true,
+    "dateOfBirth": "11 December 1999"
+  }
 }

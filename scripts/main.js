@@ -43,7 +43,8 @@ document.addEventListener('DOMContentLoaded', function () {
   var heroBadge = document.getElementById('heroBadge');
   var heroStats = document.getElementById('heroStats');
   var pdfLink = document.getElementById('downloadPdf');
-  if (heroBadge || heroStats || pdfLink) {
+  var phTitle = document.getElementById('phTitle');
+  if (heroBadge || heroStats || pdfLink || phTitle) {
     fetch('site_configuration.json')
       .then(function (r) { return r.json(); })
       .then(function (cfg) {
@@ -65,6 +66,13 @@ document.addEventListener('DOMContentLoaded', function () {
           }
         }
         if (pdfLink && cfg.resumePdf) pdfLink.setAttribute('href', cfg.resumePdf);
+        var pr = cfg.print || {};                       // header of the printed / PDF resume
+        if (phTitle && pr.title) phTitle.textContent = pr.title;
+        var dobWrap = document.getElementById('phDobWrap');
+        if (dobWrap) {
+          if (pr.showDateOfBirth === false) dobWrap.style.display = 'none';
+          else if (pr.dateOfBirth) document.getElementById('phDob').textContent = pr.dateOfBirth;
+        }
       })
       .catch(function () { /* keep the built-in defaults from index.html */ });
   }

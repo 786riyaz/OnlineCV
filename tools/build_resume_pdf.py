@@ -66,7 +66,11 @@ def main():
                 page.goto(f"http://127.0.0.1:{port}/index.html", wait_until="networkidle")
                 page.evaluate("document.fonts.ready")
                 page.wait_for_timeout(500)
-                page.pdf(path=OUT, format="A4", print_background=True, prefer_css_page_size=True)
+                page.pdf(
+                    path=OUT, format="A4", print_background=True, prefer_css_page_size=True,
+                    display_header_footer=True, header_template="<div></div>",
+                    footer_template='<div style="width:100%;text-align:center;font-size:9px;font-family:Times New Roman,serif;"><span class="pageNumber"></span></div>',
+                )
                 browser.close()
         finally:
             httpd.shutdown()
