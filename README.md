@@ -1,4 +1,4 @@
-# RiyazKhan Pathan — Online CV (UI v2)
+# RiyazKhan Pathan — Online CV
 
 Static site for GitHub Pages: `index.html` (resume) and `portfolio.html` (projects).
 
@@ -9,5 +9,29 @@ Static site for GitHub Pages: `index.html` (resume) and `portfolio.html` (projec
 
 ## Edit content
 - Resume text: `index.html`
+- Colors/theme: variables at the top of `css/main.css` (`:root` = light, `[data-theme="dark"]` = dark)
 - Portfolio cards: `project_configuration.json`
-- Colors/theme: the variables at the top of `css/main.css` (`:root` = light, `[data-theme="dark"]` = dark)
+
+### Project fields (project_configuration.json)
+| Field | Used for |
+|---|---|
+| `id` | unique name; also the deep link: `portfolio.html#sazz-world` |
+| `name`, `category`, `summary` | card title, badge, short text |
+| `group` | filter button (Web Apps, Websites, AI, IoT, Games & Media - add your own) |
+| `description`, `highlights` | "Details" popup (intro text + key-feature list) |
+| `images`, `videos` | screenshots (carousel + viewer) and demo videos (popup) |
+| `technologies`, `links` | tags and buttons |
+| `credentials` | any number of demo logins: `[{ "role": "Admin", "username": "...", "password": "..." }]` |
+| `hints` / `hintsTitle` | list of example prompts shown as chips |
+
+## Make the site faster (recommended)
+Screenshots are the heaviest part. Convert them to WebP (usually 60-80% smaller):
+
+    pip install pillow
+    python tools/optimize_images.py                       # preview
+    python tools/optimize_images.py --apply --update-refs # convert + update references
+
+Check the site, then (optionally) add `--delete-originals` to remove the old PNG/JPG files.
+
+## Other files
+`og-image.png` (link preview image), `favicon.svg`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.

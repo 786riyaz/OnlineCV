@@ -65,7 +65,11 @@ document.addEventListener('DOMContentLoaded', function () {
     }).filter(Boolean);
 
     var activateLink = function (id) {
-      navLinks.forEach(function (link) { link.classList.toggle('active', link.getAttribute('href') === '#' + id); });
+      navLinks.forEach(function (link) {
+        var on = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('active', on);
+        if (on) link.setAttribute('aria-current', 'true'); else link.removeAttribute('aria-current');
+      });
     };
     if (sections.length) {
       activateLink(sections[0].id);
@@ -98,6 +102,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
+      var trap = form.querySelector('[name="_gotcha"]');
+      if (trap && trap.value) {            // a bot filled the hidden field: pretend success, send nothing
+        status.textContent = 'Thanks! I will get back to you shortly.';
+        status.className = 'form-status text-success';
+        return;
+      }
       status.textContent = 'Sending...';
       status.className = 'form-status';
       fetch(form.getAttribute('action'), {
