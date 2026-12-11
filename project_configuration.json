@@ -73,10 +73,11 @@
       "id": "tohfa-admin",
       "name": "TOHFA Admin Application",
       "category": "Admin",
-      "group": "Web Apps",
+      "group": "Mobile Apps",
       "summary": "Admin dashboard for managing content, operations, and workflow controls.",
       "description": "A comprehensive admin portal for content management, ticket administration, alert control, scheduling, and operational oversight.",
       "technologies": [
+        "Android APK",
         "Dashboard UI",
         "Admin Panel",
         "Operations"
@@ -146,7 +147,8 @@
       "highlights": [
         "Ticket management",
         "User management",
-        "Reports and admin tools"
+        "Reports and admin tools",
+        "Available as an Android APK"
       ],
       "imageFallback": "Tohfa Admin Application",
       "credentials": [
@@ -212,10 +214,11 @@
       "id": "habit-tracker",
       "name": "Daily Habit & Activity Tracker - App",
       "category": "Productivity",
-      "group": "Web Apps",
+      "group": "Mobile Apps",
       "summary": "A habit-building app for tracking daily routines, goals, and performance progress.",
       "description": "A productivity-focused application that helps users build and maintain habits through routine tracking, daily goals, and dashboard insights.",
       "technologies": [
+        "Android APK",
         "Productivity",
         "Tracker",
         "Mobile Web"
@@ -270,7 +273,8 @@
       "highlights": [
         "Habit tracking",
         "Dashboard analytics",
-        "Setup flow"
+        "Setup flow",
+        "Available as an Android APK"
       ],
       "imageFallback": "Daily Habit Tracker"
     },
@@ -493,7 +497,7 @@
       "name": "Smart City Project",
       "category": "IoT",
       "group": "IoT",
-      "summary": "Smart city automation project with sensor-based monitoring and real-time data collection.",
+      "summary": "Smart city automation project with sensor-based monitoring and real-time data collection, with demonstration videos.",
       "description": "An IoT-based smart city showcase for parking, water management, waste management, and street lighting solutions.",
       "technologies": [
         "IoT",
@@ -514,6 +518,9 @@
       ],
       "links": [],
       "highlights": [
+        "Smart automation solutions",
+        "Sensor-based monitoring",
+        "Real-time data collection",
         "Smart parking",
         "Water monitoring",
         "Waste automation",
@@ -529,7 +536,8 @@
       "summary": "AI-powered shopping assistant for product discovery and conversational commerce.",
       "description": "An AI commerce experience that helps users discover products and receive recommendations through natural language conversation.",
       "technologies": [
-        "OpenAI",
+        "OpenAI API",
+        "RAG",
         "Chatbot",
         "E-commerce"
       ],
@@ -552,18 +560,21 @@
         }
       ],
       "highlights": [
-        "Natural language search",
+        "AI-powered product search",
         "Product recommendations",
-        "Conversational commerce"
+        "Natural language understanding",
+        "E-commerce integration"
       ],
       "imageFallback": "Hommer AI Commerce Chatbot",
       "hints": [
         "Show Me Products",
+        "I want to buy washing machine",
+        "I want to buy mixer",
         "I want floor standing AC",
         "Details of ID 001.009.001.005",
         "Add product 001.009.001.005 to my cart"
       ],
-      "hintsTitle": "Try asking"
+      "hintsTitle": "Sample queries"
     },
     {
       "id": "ludo-game",
