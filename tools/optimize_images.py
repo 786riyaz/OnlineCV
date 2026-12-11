@@ -1,7 +1,3 @@
-# pip install pillow
-# python tools/optimize_images.py
-# python tools/optimize_images.py --apply --update-refs
-
 #!/usr/bin/env python3
 """
 Convert the PNG/JPG images in ./images to compressed WebP and (optionally)

@@ -285,6 +285,10 @@
     document.body.appendChild(el);
     lightboxEl = el;
 
+    el.querySelector('.lightbox-img').addEventListener('click', function (e) {
+      e.stopPropagation();
+      el.querySelector('.lightbox-stage').classList.toggle('zoomed');
+    });
     el.querySelector('.lightbox-close').addEventListener('click', closeLightbox);
     el.querySelector('.lightbox-arrow.prev').addEventListener('click', function (e) { e.stopPropagation(); lightboxStep(-1); });
     el.querySelector('.lightbox-arrow.next').addEventListener('click', function (e) { e.stopPropagation(); lightboxStep(1); });
@@ -314,6 +318,7 @@
     var el = ensureLightbox();
     var n = data.images.length, multi = n > 1;
     var img = el.querySelector('.lightbox-img');
+    el.querySelector('.lightbox-stage').classList.remove('zoomed');
     img.src = data.images[lightboxState.index];
     img.alt = data.name + ' — screenshot ' + (lightboxState.index + 1) + ' of ' + n;
     el.querySelector('.lightbox-title').textContent = data.name;

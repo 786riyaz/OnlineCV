@@ -1,0 +1,238 @@
+Baat_Chit/01 Create Account User 1.png
+Baat_Chit/02 Login Admin 1.png
+Baat_Chit/03 User Chatting 02 - Searching.png
+Baat_Chit/03 User Chatting 06 - Messaging.png
+Baat_Chit/03 User Chatting 09 - AI Suggestion.png
+Baat_Chit/03 User Chatting 12 - Trial Expired.png
+Baat_Chit/04 Approving User 3.png
+Baat_Chit/05 Messages After Approval.png
+Baat_Chit/06 Messaging Admin For Approval 4.png
+Baat_Chit/07 Group Messaging 01 - Creating Group.png
+Baat_Chit/07 Group Messaging 09 - Media Sharing.png
+Baat_Chit/08 Password Reset 02 - Sending Link.png
+Baat_Chit/08 Password Reset 03 - Mail Received.png
+Baat_Chit/08 Password Reset 05 - New Password.png
+Baat_Chit/08 Password Reset 07 - New Password.png
+Habit_Tracker_App/11 Tracker Page.jpg
+Habit_Tracker_App/14 Tracker Page.jpg
+Habit_Tracker_App/16 Tracker Page.jpg
+Habit_Tracker_App/24 ToDo Page.jpg
+Habit_Tracker_App/25 ToDo Page.jpg
+Habit_Tracker_App/27 ToDo Page.jpg
+Habit_Tracker_App/28 ToDo Page.jpg
+Habit_Tracker_App/29 ToDo Page.jpg
+Habit_Tracker_App/30 ToDo Page.jpg
+Habit_Tracker_App/33 DashBoard Page.jpg
+Habit_Tracker_App/41 Month View Page.jpg
+Habit_Tracker_App/51 Setup Page.jpg
+Habit_Tracker_App/52 Setup Page.jpg
+Habit_Tracker_App/56 Setup Page.jpg
+Habit_Tracker_App/63 Setup Page.jpg
+Habit_Tracker_App/Habit_Tracker_Application_v5.apk
+Habit_Tracker_Web/01_Activity_Tracker_Black_Theme.png
+Habit_Tracker_Web/01_Activity_Tracker_Purple_Theme.png
+Habit_Tracker_Web/01_Activity_Tracker_White_Theme.png
+Habit_Tracker_Web/02_Activity_Tracker_Task_Marking.png
+Habit_Tracker_Web/03_To_Do_Page.png
+Habit_Tracker_Web/04_Dashboard_Page_Review.png
+Habit_Tracker_Web/05_Month_View.png
+Habit_Tracker_Web/06_Setup_Page_Daily_Task.png
+Habit_Tracker_Web/07_Setup_Page_Weekly_Task.png
+Habit_Tracker_Web/08_Expot_Data.png
+Habit_Tracker_Web/09_Import_Data.png
+Hommer/01_HomePage.png
+Hommer/02_Bot.png
+Hommer/03_Chat1.png
+Hommer/04_Chat1.png
+Hommer/05_Chat1.png
+Hommer/06_Chat1.png
+Hommer/07_Chat1.png
+Hommer/08_Chat2.png
+Hommer/09_Chat2.png
+Iram_Wellness_Zone/01_Header.png
+Iram_Wellness_Zone/02_About_Us.png
+Iram_Wellness_Zone/03_Why_Choose.png
+Iram_Wellness_Zone/04_Results.png
+Iram_Wellness_Zone/05_Services.png
+Iram_Wellness_Zone/06_Stories.png
+Iram_Wellness_Zone/07_FAQ.png
+Iram_Wellness_Zone/08_Contact.png
+Iram_Wellness_Zone/09_Footer.png
+Kaya_Admin/01 Overview Page.png
+Kaya_Admin/02 Member Page.png
+Kaya_Admin/03 Schedule Page 1.png
+Kaya_Admin/03 Schedule Page 2.png
+Kaya_Admin/04 Reminders.png
+Kaya_Admin/05 BirthDays Page.png
+Kaya_Admin/06 Expiring Page.png
+Kaya_Admin/07 Enquiry Page.png
+Kaya_Admin/08 Task Page.png
+Kaya_Admin/09 Events Page.png
+Kaya_Admin/10 Revenue Page.png
+Kaya_Admin/11 Analytics Page.png
+Kaya_Admin/12 Attendence Page.png
+Kaya_Admin/13 Add New Member Page.png
+Kaya_Admin/14 PWA Installing.png
+Kaya_Admin/15 PWA Application.png
+Kaya_Admin/16 Slot Page.png
+Kaya_Admin/17 Yoga Classes Page.png
+Kaya_Admin/18 PhysioTherapy Page.png
+Kaya_Admin/19 WorkShop Page.png
+Kaya_Admin/20 Nutrition Page.png
+Kaya_Admin/21 Studio Setup Page.png
+Kaya_Admin/22 Plans And Pricing Page 1.png
+Kaya_Admin/23 User Management Page 1.png
+Learning_Management/01_Priority_Page.png
+Learning_Management/02_Video_Page.png
+Learning_Management/03_Learning_Page.png
+Learning_Management/04_Notes_Page.png
+Learning_Management/05_Setting_Page.png
+Learning_Management/06_Setting_Page.png
+Learning_Management/12_Video_Page-Imported_Video.png
+Learning_Management/14_Video_Page-Inserting_New_Video.png
+Learning_Management/17_Video_Page-Searching_Video.png
+Learning_Management/18_Video_Page-Exporting_Video.png
+Learning_Management/21_Priority_Page-Importing_Excel.png
+Learning_Management/26_Priority_Page-Exporting_Excel.png
+Learning_Management/31_Database_Collection.png
+Learning_Management/32_Database_Collection.png
+list-files.js
+NetFlix_Clone/01 Admin Login.png
+NetFlix_Clone/02 Videos List 1.png
+NetFlix_Clone/02 Videos List 2.png
+NetFlix_Clone/04 Folders.png
+NetFlix_Clone/05 Searching.png
+NetFlix_Clone/06 Folder View.png
+NetFlix_Clone/06 List View.png
+NetFlix_Clone/06 Tile View.png
+NetFlix_Clone/07 Library Folder Selection 3.png
+NetFlix_Clone/10 Guest Login.png
+NetFlix_Clone/11 No Folder Access.png
+NetFlix_Clone/13 Audio Switching.png
+NetFlix_Clone/14 SubTitle Switching.png
+NetFlix_Clone/15 Download Video.png
+NetFlix_Clone/17 Keyboard Shortcuts.png
+NetFlix_Clone/18 PIP Player.png
+NV_Mukhwas/01_Hero_Page.png
+NV_Mukhwas/02_Description.png
+NV_Mukhwas/03_Predefined_Menu.png
+NV_Mukhwas/04_Custom_Menu.png
+NV_Mukhwas/05_WhatsApp_Message_Permission.png
+NV_Mukhwas/06_WhatsApp_Menu_Message.png
+NV_Mukhwas/07_WhatsApp_Custom_Menu.png
+NV_Mukhwas/07_WhatsApp_Custom_Permission.png
+Private_Ludo_Game/01_Login_Screen.png
+Private_Ludo_Game/04_Local_Player_Created.png
+Private_Ludo_Game/05_Online_Player_Joined.png
+Private_Ludo_Game/06_Online_Player_Visible_on_Room_Creation.png
+Private_Ludo_Game/07_Assigned_Color.png
+Private_Ludo_Game/14_Players_Reactions.png
+Private_Ludo_Game/16_Six_to_Open.png
+Private_Ludo_Game/17_Auto_Movement.png
+Private_Ludo_Game/19_Token_Selection_Normally.png
+Private_Ludo_Game/20_End_Game_Prompt.png
+Sazz_World_Restaurant/00_Render_Instance_Loading.png
+Sazz_World_Restaurant/01_Login_Screen.png
+Sazz_World_Restaurant/02_Dashboard_Page.png
+Sazz_World_Restaurant/03_New_Order_1.png
+Sazz_World_Restaurant/03_New_Order_2.png
+Sazz_World_Restaurant/03_New_Order_3.png
+Sazz_World_Restaurant/04_Quick_Order_1.png
+Sazz_World_Restaurant/04_Quick_Order_2.png
+Sazz_World_Restaurant/04_Voice_Order_Booking.png
+Sazz_World_Restaurant/05_Orders.png
+Sazz_World_Restaurant/06_Live_Order_2.png
+Sazz_World_Restaurant/07_Kitchen.png
+Sazz_World_Restaurant/08_Customer_Display.png
+Sazz_World_Restaurant/09_Customer.png
+Sazz_World_Restaurant/10_Closing_Report.png
+Sazz_World_Restaurant/11_Menu_1.png
+Sazz_World_Restaurant/11_Menu_2.png
+Sazz_World_Restaurant/12_Staff.png
+Sazz_World_Restaurant/13_Activity_Logs.png
+Sazz_World_Restaurant/15_Setting_Page_1.png
+Sazz_World_Restaurant/15_Setting_Page_2.png
+Sazz_World_Restaurant/15_Setting_Page_Mail_Received.png
+Sazz_World_Restaurant/16_Dislpay_Settings.png
+Sazz_World_Restaurant/16_Global_Search.png
+Sazz_World_Restaurant/16_Keyboard_Shortcut.png
+Sazz_World_Restaurant/17_PWA_Installation.png
+Sazz_World_Restaurant/20_Viewer_Activity_Logs.png
+Sazz_World_Restaurant/20_Viewer_New_Order.png
+Sazz_World_Restaurant/20_Viewer_Settings.png
+Smart_City/00_Smart_City-Technothon_PPT.pptx
+Smart_City/01_Smart_Parking.mp4
+Smart_City/01_Smart_Parking_Diagram.jpg
+Smart_City/02_Smart_Water_Management.mp4
+Smart_City/02_Smart_Water_Management_Diagram.jpg
+Smart_City/03_Smart_Waste_Management.mp4
+Smart_City/03_Smart_Waste_Management_Diagram.jpg
+Smart_City/04_Smart_Street_Light.mp4
+Smart_City/04_Smart_Street_Light_Diagram.jpg
+TOHFA/Admin_App/02 Dashboard Cache Invalidate Button.png
+TOHFA/Admin_App/12 Category Filter.png
+TOHFA/Admin_App/13 Priority Fitler.png
+TOHFA/Admin_App/14 Status Filter.png
+TOHFA/Admin_App/15 Location Search.png
+TOHFA/Admin_App/21 Pending Ticket Page.png
+TOHFA/Admin_App/31 Ticket View Page.png
+TOHFA/Admin_App/33 Edit Ticket Category.png
+TOHFA/Admin_App/34 Edit Ticket Status.png
+TOHFA/Admin_App/36 Edit Ticket Location.png
+TOHFA/Admin_App/39 Edit Ticket Timeline.png
+TOHFA/Admin_App/43 Category Save.png
+TOHFA/Admin_App/54 Adding New Area.png
+TOHFA/Admin_App/62 State & Code Page Edit.png
+TOHFA/Admin_App/71 Alert & Notice Page.png
+TOHFA/Admin_App/75 Aleart Edit Gujarati.png
+TOHFA/Admin_App/81 Chatbot Message Page.png
+TOHFA/Admin_App/83 Chatbot Message Edit Hindi.png
+TOHFA/Admin_App/91 Notification Page.png
+TOHFA/Admin_App/A3 Translation Section Filter.png
+TOHFA/Admin_App/B2 Location Translation Edit.png
+TOHFA/Admin_App/C2 Audit Log Date Filter.png
+TOHFA/Admin_App/C3 Audit Log Admin Name Filter.png
+TOHFA/Admin_App/C4 Audit Log Action Filter.png
+TOHFA/Admin_App/D1 User Management Page.png
+TOHFA/Public_App/Desktop/A01 Dashboard.png
+TOHFA/Public_App/Desktop/A02 Dashboard.png
+TOHFA/Public_App/Desktop/A04 Dashboard.png
+TOHFA/Public_App/Desktop/A05 Dashboard.png
+TOHFA/Public_App/Desktop/A06 Dashboard.png
+TOHFA/Public_App/Desktop/A07 Dashboard.png
+TOHFA/Public_App/Desktop/A08 Dashboard.png
+TOHFA/Public_App/Desktop/A09 Dashboard.png
+TOHFA/Public_App/Desktop/A10 Dashboard.png
+TOHFA/Public_App/Desktop/B01 New Ticket Creation.png
+TOHFA/Public_App/Desktop/B02 New Ticket Creation.png
+TOHFA/Public_App/Desktop/B03 New Ticket Creation.png
+TOHFA/Public_App/Desktop/B04 New Ticket Creation.png
+TOHFA/Public_App/Desktop/B05 New Ticket Creation.png
+TOHFA/Public_App/Desktop/C01 Saved Tickets.png
+TOHFA/Public_App/Desktop/D01 My Tickets.png
+TOHFA/Public_App/Desktop/F01 Submit Ticket.png
+TOHFA/Public_App/Desktop/G01 Chatbot.png
+TOHFA/Public_App/Desktop/G02 Chatbot.png
+TOHFA/Public_App/Desktop/G03 Chatbot.png
+TOHFA/Public_App/Desktop/G04 Chatbot.png
+TOHFA/Public_App/Desktop/H01 Ticket View.png
+TOHFA/Public_App/Desktop/H02 Ticket View.png
+TOHFA/Public_App/Mobile/A01 Dashboard.png
+TOHFA/Public_App/Mobile/A02 Dashboard.png
+TOHFA/Public_App/Mobile/A03 Dashboard.png
+TOHFA/Public_App/Mobile/B01 New Complaint.png
+TOHFA/Public_App/Mobile/B02 New Complaint.png
+TOHFA/Public_App/Mobile/C01 My Complaints.png
+TOHFA/Public_App/Mobile/D01 Saved Complaints.png
+TOHFA/Public_App/Mobile/E01 View Tickets.png
+TOHFA/Public_App/Mobile/E02 View Tickets.png
+TOHFA/Public_App/Mobile/F01 Chatbot.png
+TV_Repair/01_Hero.png
+TV_Repair/02_Stats.png
+TV_Repair/03_Services.png
+TV_Repair/04_Process.png
+TV_Repair/05_Brands.png
+TV_Repair/06_Review.png
+TV_Repair/07_Booking.png
+TV_Repair/08_Booking.png
+TV_Repair/09_Footer.png
