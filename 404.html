@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en-US" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found - RiyazKhan Pathan</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#090d1a">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script>
+    /* This page can be served from any depth (e.g. /OnlineCV/some/wrong/url), so pin the base path first */
+    (function () {
+      var base = '/';
+      if (/\.github\.io$/.test(location.hostname)) {
+        var seg = location.pathname.split('/')[1];
+        if (seg) base = '/' + seg + '/';
+      }
+      document.write('<base href="' + base + '">');
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap">
+  <link href="css/font-awesome/css/all.min.css?ver=2.0.0" rel="stylesheet">
+  <link href="css/main.css?ver=2.0.0" rel="stylesheet">
+  <style>
+    .nf-wrap { min-height: 100vh; display: grid; place-items: center; padding: 1.5rem; text-align: center; }
+    .nf-card { width: min(560px, 100%); }
+    .nf-code { margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; line-height: 1; font-size: clamp(5rem, 22vw, 9rem);
+      background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .nf-card h1 { margin: .5rem 0 .6rem; font-size: clamp(1.4rem, 3vw + .8rem, 2rem); font-weight: 800; }
+    .nf-card p { text-align: center; }
+    .nf-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
+    .nf-brand { justify-content: center; margin-bottom: 1.5rem; }
+    .nf-theme { position: fixed; top: 1rem; right: 1rem; }
+  </style>
+</head>
+<body>
+  <button id="nfTheme" class="theme-toggle-btn nf-theme" type="button" aria-label="Toggle light / dark theme"><i class="fas fa-sun"></i></button>
+  <main class="nf-wrap">
+    <div class="panel nf-card">
+      <a class="brand nf-brand" href="./" aria-label="RiyazKhan Pathan - home"><span class="brand-mark">RK</span><span class="brand-text">RiyazKhan Pathan</span></a>
+      <p class="nf-code" aria-hidden="true">404</p>
+      <h1>This page doesn't exist</h1>
+      <p>The link may be broken or the page may have moved. Here are some places to go instead.</p>
+      <div class="nf-actions">
+        <a class="btn btn-info" href="./"><i class="fas fa-home"></i>Resume</a>
+        <a class="btn btn-outline-info" href="portfolio.html"><i class="fas fa-briefcase"></i>Portfolio</a>
+        <a class="btn btn-outline-info" href="./#contact"><i class="fas fa-paper-plane"></i>Contact</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var root = document.documentElement, btn = document.getElementById('nfTheme');
+      function icon() { btn.querySelector('i').className = root.getAttribute('data-theme') === 'dark' ? 'fas fa-sun' : 'fas fa-moon'; }
+      icon();
+      btn.addEventListener('click', function () {
+        var n = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', n);
+        try { localStorage.setItem('theme', n); } catch (e) {}
+        icon();
+      });
+    })();
+  </script>
+</body>
+</html>

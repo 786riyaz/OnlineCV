@@ -694,6 +694,20 @@ main:focus { outline: none; }
 .card.is-targeted { animation: targetGlow 2.4s ease; }
 @keyframes targetGlow { 0%, 60% { box-shadow: 0 0 0 3px var(--accent), 0 0 40px var(--accent); border-color: var(--accent); } 100% { box-shadow: none; } }
 
+
+/* ---------- Award ribbon / chip ---------- */
+.award-ribbon, .award-chip {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .28rem .75rem; border-radius: 999px;
+  background: linear-gradient(135deg, #fde68a, #f59e0b); color: #4a2a00;
+  font-size: .74rem; font-weight: 800; letter-spacing: .03em;
+  box-shadow: 0 6px 16px rgba(245, 158, 11, .4);
+}
+.award-ribbon i, .award-chip i { margin: 0; }
+.award-ribbon { position: absolute; top: 10px; left: 10px; z-index: 3; pointer-events: none; }
+.award-chip { margin-left: .4rem; vertical-align: middle; }
+.award-chip[hidden] { display: none; }
+
 /* ---------- Details popup ---------- */
 .detail-overlay { display: none; position: fixed; inset: 0; z-index: 1900; align-items: center; justify-content: center; padding: 1.25rem; background: rgba(4, 7, 16, .8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .detail-overlay.show { display: flex; }
@@ -839,19 +853,107 @@ body.lightbox-open { overflow: hidden; }
 :root[data-theme="dark"] .brand-mark { color: #0b1020; }
 :root[data-theme="dark"] .filter-btn.active .count { background: rgba(11, 16, 32, .18); color: #0b1020; }
 
-/* ---------- Print (PDF-friendly, always light) ---------- */
+/* ---------- Print-only blocks (hidden on screen) ---------- */
+.print-only, .print-header, .print-qr { display: none; }
+
+/* ---------- Awards ---------- */
+.award-list { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+.award-list li { display: flex; align-items: center; gap: 1rem; margin: 0; padding: 1rem 1.2rem; border-radius: 16px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); font-weight: 500; }
+.award-list .ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #fde68a, #f59e0b); color: #4a2a00; }
+.award-list .ico i { margin: 0; }
+
+/* ---------- Print / PDF: classic one-column resume, always light, A4 ---------- */
+@page { size: A4; margin: 12mm 14mm 15mm; }
 @media print {
-  :root, :root[data-theme="dark"] {
-    --bg: #fff; --surface: #fff; --surface-2: #fff; --text: #000; --text-soft: #222; --muted: #444;
-    --border: #ccc; --shadow: none; --accent-ink: #1e1b8a;
+  :root, :root[data-theme="dark"], :root[data-theme="light"] {
+    --bg: #fff; --surface: #fff; --surface-2: #fff; --surface-3: #eee;
+    --text: #000; --text-soft: #000; --muted: #333;
+    --border: #bbb; --border-strong: #999; --shadow: none;
+    --accent-ink: #1a56c4; --accent-soft: transparent; --success: #000;
   }
-  body { background: #fff !important; }
-  [data-aos] { opacity: 1 !important; transform: none !important; }
-  .site-header, #backToTop, .theme-toggle-btn, .hero-actions, .header-social { display: none !important; }
+  *, *::before, *::after { font-family: "Times New Roman", "Liberation Serif", Times, serif !important; box-shadow: none !important; text-shadow: none !important; }
+  i, .fas, .far, .fab { display: none !important; }
+  html { font-size: 10px; scroll-behavior: auto; }
+  body { background: #fff !important; color: #000; font-size: 10pt; line-height: 1.28; }
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+  /* hide everything that is only for the screen */
+  .site-header, #backToTop, .skip-link, .theme-toggle-btn, .hero, .d-print-none, .print-hide, footer,
+  #contact, #academic-projects, .info-grid, .project-tags, .timeline::before, .timeline-card::before,
+  .section-heading .text-muted, .edu-label, .award-list .ico { display: none !important; }
   .container { max-width: 100%; padding: 0; }
-  .panel, .section-panel, .hero { box-shadow: none !important; border-radius: 0; break-inside: avoid-page; padding: 1rem 0; border: 0; }
-  .hero { background: #fff !important; color: #000; }
-  .hero-bg, .hero::before, .avatar::before { display: none; }
-  .intro-title, .intro-subtitle, .hero-stats b, .hero-stats li { color: #000 !important; background: none; border-color: #ccc; }
-  .timeline-card { break-inside: avoid; }
+  .page-content { padding: 0; }
+  .resume-container { display: flex; flex-direction: column; gap: 0; }
+
+  /* order of sections, as in the hand-made resume */
+  .print-header { order: 0; } #summary { order: 1; } #education { order: 2; } #skills { order: 3; }
+  #experience { order: 4; } #projects { order: 5; } #awards { order: 6; } .print-qr { order: 9; }
+
+  /* header */
+  .print-header { display: block; text-align: center; margin: 0 0 9px; }
+  .ph-name { margin: 0; font-size: 22pt; font-weight: 700; letter-spacing: .01em; color: #000; }
+  .ph-title { font-size: 10.5pt; font-weight: 700; margin: 1px 0 3px; }
+  .ph-line { font-size: 9.6pt; line-height: 1.5; color: #000; }
+  .ph-line b { font-weight: 700; }
+  .ph-line a { color: #1a56c4; font-weight: 700; text-decoration: underline; }
+
+  /* sections */
+  .panel, .section-panel { padding: 0; margin: 0 0 11px; border: 0; border-radius: 0; background: none; }
+  .section-heading { display: block; margin: 0 0 4px; padding: 2px 9px; background: #bcbcbc; color: #000; font-size: 11.5pt; font-weight: 700; border-radius: 0; break-after: avoid; }
+  .section-heading::before { display: none; }
+  .panel > p, .panel p, li { color: #000; }
+  p { margin: 0 0 3px; }
+  p, li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+  #summary > p { padding: 0 6px; }
+  a { color: #1a56c4; text-decoration: underline; }
+  li + li { margin-top: 1px; }
+  li::marker { color: #000; }
+  p strong, li strong { color: #000; }
+
+  /* skills as bullet lines: "Label: item, item" */
+  .skills-grid { display: block; }
+  .skill-group { display: list-item; list-style: disc; margin: 0 0 1px 24px; padding: 0; border: 0; border-radius: 0; background: none; text-align: left; }
+  .skill-group h3 { display: inline; margin: 0; font-size: inherit; font-weight: 700; color: #000; }
+  .skill-group h3::after { content: ": "; }
+  .chips { display: inline; }
+  .chip { display: inline; padding: 0; border: 0; border-radius: 0; background: none; font-size: inherit; color: #000; }
+  .chip:not(:last-child)::after { content: ", "; }
+
+  /* experience / projects / education cards: "Title (dates)" then bullets */
+  .timeline { display: block; padding: 0; }
+  .timeline-card { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 5px; margin: 0 0 6px; padding: 0 6px; border: 0; border-radius: 0; background: none; overflow: visible; }
+  .timeline-head, .timeline-body { display: contents; }
+  .timeline-head .h5 { margin: 0; font-size: 10.4pt; font-weight: 700; text-decoration: underline; color: #000; }
+  .timeline-head .h5 .text-muted { font-size: inherit !important; font-weight: 700; color: #000 !important; text-decoration: inherit; }
+  #projects .timeline-head .h5 .text-muted::before { content: "\2013  "; }
+  .date-pill { display: inline; margin: 0; padding: 0; background: none; font-size: 10.4pt; font-weight: 700; color: #000 !important; text-decoration: underline; }
+  .date-pill::before { content: "("; } .date-pill::after { content: ")"; }
+  .timeline-card p, .timeline-card ul { flex: 0 0 100%; margin: 2px 0 0; }
+  .timeline-card ul { padding-left: 20px; }
+  .timeline-card li { margin: 0 0 1.5px; }
+  .timeline-body em { font-style: normal; font-weight: 400; color: #000; }
+  .timeline-card em + * { font-weight: 400; }
+
+  /* education: "• Degree: 2018 - 2021 : 8.58 CGPA" + college line */
+  #education .timeline-card { break-inside: avoid; column-gap: 0; }
+  #education .h5 { order: 1; margin-right: .4em; text-decoration: none; }
+  #education .h5::before { content: "\2022"; margin-right: .5em; }
+  #education .h5::after { content: ":"; }
+  #education .date-pill { order: 2; margin-right: .4em; text-decoration: none; }
+  #education .date-pill::before, #education .date-pill::after { content: ""; }
+  #education .edu-result { order: 3; flex: 0 0 auto; margin: 0; font-weight: 700; }
+  #education .edu-result::before { content: ":"; margin-right: .4em; }
+  #education .edu-school { order: 4; flex: 0 0 100%; margin: 0 0 0 11px; }
+
+  /* awards */
+  .award-list { display: block; padding-left: 28px; list-style: disc; }
+  .award-list li { display: list-item; margin: 0 0 1px; padding: 0; border: 0; border-radius: 0; background: none; font-weight: 400; }
+  .print-other { display: block; margin: 3px 0 0; padding: 0 6px; }
+
+  /* last page: QR codes */
+  .print-qr { display: block; break-before: page; text-align: center; padding-top: 6mm; }
+  .qr-block { margin: 0 0 14mm; }
+  .qr-block h2 { margin: 0 0 4px; font-size: 20pt; font-weight: 700; text-decoration: underline; color: #000; }
+  .qr-block img { display: block; width: 62mm; height: 62mm; margin: 0 auto 3px; }
+  .qr-block a { font-size: 11pt; color: #1a56c4; }
 }

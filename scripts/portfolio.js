@@ -174,6 +174,9 @@
         '" target="_blank" rel="noopener noreferrer">' + escapeHtml(link.label) + '</a>';
     }).join('');
 
+    var awardHtml = project.award
+      ? '<span class="award-ribbon"><i class="fas fa-trophy"></i>' + escapeHtml(project.award) + '</span>' : '';
+
     var wrapAttrs = hasImages
       ? ' role="button" tabindex="0" aria-label="View screenshots of ' + name + '"'
       : ' style="cursor:default"';
@@ -181,7 +184,7 @@
     return '<div class="col-lg-6 project-col" data-id="' + escapeHtml(project.id) + '">' +
       '<article class="card" id="' + escapeHtml(project.id) + '" aria-label="' + name + '">' +
       '<div class="project-carousel-wrap" data-project-id="' + escapeHtml(project.id) + '"' + wrapAttrs + '>' +
-      imagesHtml + fallbackHtml + dotsHtml + arrowsHtml + expandHintHtml + '</div>' +
+      imagesHtml + fallbackHtml + dotsHtml + arrowsHtml + expandHintHtml + awardHtml + '</div>' +
       '<div class="card-body">' +
       '<div class="d-flex justify-content-between align-items-start gap-2 mb-2">' +
       '<h3 class="card-title mb-0">' + name + '</h3>' +
@@ -372,7 +375,7 @@
     el.innerHTML =
       '<div class="detail-panel">' +
       '<div class="detail-head">' +
-      '<div class="detail-head-text"><span class="badge bg-info" id="detailCat"></span><h3 id="detailTitle"></h3></div>' +
+      '<div class="detail-head-text"><span class="badge bg-info" id="detailCat"></span><span class="award-chip" id="detailAward" hidden></span><h3 id="detailTitle"></h3></div>' +
       '<button type="button" class="detail-close" aria-label="Close details"><i class="fas fa-times"></i></button>' +
       '</div>' +
       '<div class="detail-body" id="detailBody"></div>' +
@@ -396,6 +399,9 @@
     var el = ensureDetail();
     el.querySelector('#detailCat').textContent = p.category || '';
     el.querySelector('#detailTitle').textContent = p.name;
+    var aw = el.querySelector('#detailAward');
+    aw.hidden = !p.award;
+    aw.innerHTML = p.award ? '<i class="fas fa-trophy"></i>' + escapeHtml(p.award) : '';
 
     var images = p.images || [];
     var html = '';
