@@ -424,10 +424,6 @@
       "videos": [],
       "links": [
         {
-          "label": "Website",
-          "url": "https://book.kayahaus.in/"
-        },
-        {
           "label": "Admin Panel",
           "url": "https://kayahaus.in/"
         }
@@ -438,6 +434,41 @@
         "Yoga classes workflow"
       ],
       "imageFallback": "Kaya Yoga Platform"
+    },
+    {
+      "id": "kaya-booking",
+      "name": "Kaya Yoga Booking",
+      "category": "Platform",
+      "group": "Websites",
+      "summary": "Yoga Website where user can book the slot for yoga classes and workshops.",
+      "description": "A yoga platform with a public-facing website and a dedicated admin experience for members and operations.",
+      "technologies": [
+        "Yoga",
+        "Public Facing",
+        "Web"
+      ],
+      "images": [
+        "images/Freelance_Projects/Kaya_Public/01_Hero.webp",
+        "images/Freelance_Projects/Kaya_Public/02_Studio.webp",
+        "images/Freelance_Projects/Kaya_Public/03_Yin_Yoga.webp",
+        "images/Freelance_Projects/Kaya_Public/04_Celebrations.webp",
+        "images/Freelance_Projects/Kaya_Public/05_Occasions.webp",
+        "images/Freelance_Projects/Kaya_Public/06_Room.webp",
+        "images/Freelance_Projects/Kaya_Public/07_Footer.webp"
+      ],
+      "videos": [],
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://book.kayahaus.in/"
+        }
+      ],
+      "highlights": [
+        "Member management",
+        "Analytics dashboard",
+        "Yoga classes workflow"
+      ],
+      "imageFallback": "Kaya Yoga Booking"
     },
     {
       "id": "smart-city",
@@ -848,6 +879,10 @@
         {
           "label": "Demo App",
           "url": "https://sazz-world.vercel.app"
+        },
+         {
+          "label": "Client App",
+          "url": "https://sazz-world.onrender.com"
         }
       ],
       "highlights": [
@@ -867,77 +902,6 @@
           "username": "chef",
           "password": "Chef@123"
         },
-        {
-          "role": "Viewer",
-          "username": "viewer",
-          "password": "View@12345"
-        }
-      ]
-    },
-    {
-      "id": "sazz-world",
-      "name": "Sazz World",
-      "category": "Order Booking",
-      "group": "Web Apps",
-      "summary": "A order booking app for a local business with product catalog, order management, staff management, customer database and WhatsApp integration.",
-      "description": "",
-      "technologies": [
-        "Web Socket",
-        "Render",
-        "PWA"
-      ],
-      "images": [
-       "images/Freelance_Projects/Sazz_World_Restaurant/00_Render_Instance_Loading.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/01_Login_Screen.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/02_Dashboard_Page.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_1.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/03_New_Order_3.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_1.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/04_Quick_Order_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/04_Voice_Order_Booking.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/05_Orders.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/06_Live_Order_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/07_Kitchen.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/08_Customer_Display.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/09_Customer.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/10_Closing_Report.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_1.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/11_Menu_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/12_Staff.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/13_Activity_Logs.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_1.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/15_Setting_Page_Mail_Received.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/16_Dislpay_Settings.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/16_Global_Search.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/16_Keyboard_Shortcut.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/17_PWA_Installation.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/18_Mobile_Installed_PWA.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_1.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_2.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_3.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_4.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_5.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/19_Mobile_PWA_View_6.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Activity_Logs.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_New_Order.webp",
-        "images/Freelance_Projects/Sazz_World_Restaurant/20_Viewer_Settings.webp"
-      ],
-      "videos": [],
-      "links": [
-        {
-          "label": "View Actual App",
-          "url": "https://sazz-world.onrender.com"
-        }
-      ],
-      "highlights": [
-        "Habit tracking",
-        "Dashboard analytics",
-        "Setup flow"
-      ],
-      "imageFallback": "Daily Habit Tracker",
-      "credentials": [
         {
           "role": "Viewer",
           "username": "viewer",
