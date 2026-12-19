@@ -564,6 +564,48 @@
       "hintsTitle": "Sample queries"
     },
     {
+      "id": "ai-resume-parser",
+      "name": "AI Resume Parser",
+      "category": "AI",
+      "group": "AI",
+      "summary": "Local, privacy-first resume parser that extracts structured candidate details from PDF resumes using an on-device LLM and exports them to Excel.",
+      "description": "A Next.js web application that automates resume screening. Recruiters upload one or many PDF resumes (up to 10 MB each) through a drag-and-drop zone, and a locally running Ollama language model reads each resume and extracts structured candidate details such as name, mobile number, email, 10th, 12th, diploma, graduation and post-graduation results, B.Tech score, CGPA, percentage, college, branch and graduation year. Resumes are parsed one by one with live progress feedback, and the results appear in a searchable candidates table that can be reviewed and edited before being exported as a formatted Excel (.xlsx) workbook with filterable headers. Because all AI processing runs on the administrator's own machine through Ollama, resume data never leaves the local environment and no paid cloud AI API is required. The app ships with light and dark themes and can be installed as a PWA for quick desktop access.",
+      "technologies": [
+        "Next.js",
+        "Ollama",
+        "Local LLM",
+        "Excel Export"
+      ],
+      "images": [
+        "images/Freelance_Projects/AI_Resume_Parser/01_Dashboard.webp",
+        "images/Freelance_Projects/AI_Resume_Parser/02_Uploaded_PDFs.webp",
+        "images/Freelance_Projects/AI_Resume_Parser/03_Extracting_Details.webp",
+        "images/Freelance_Projects/AI_Resume_Parser/04_Extracted_Details.webp",
+        "images/Freelance_Projects/AI_Resume_Parser/05_Sample_Excel_Data.webp",
+        "images/Freelance_Projects/AI_Resume_Parser/06_Searching_data.webp"
+      ],
+      "videos": [],
+      "links": [],
+      "highlights": [
+        "Bulk PDF resume upload with drag-and-drop",
+        "Local LLM extraction powered by Ollama",
+        "Privacy-first processing with no data sent to the cloud",
+        "No paid AI API required",
+        "Extracts contact details and complete academic history",
+        "Captures 10th, 12th, diploma, graduation, post-graduation, B.Tech and CGPA",
+        "Detects college, branch and graduation year",
+        "Live per-resume parsing progress with percentage bar",
+        "Searchable candidates table",
+        "Review and edit extracted details before export",
+        "One-click Excel (.xlsx) download with filterable headers",
+        "PDF validation with a 10 MB per-file limit",
+        "Light and dark themes",
+        "Installable as a PWA",
+        "Responsive user interface"
+      ],
+      "imageFallback": "AI Resume Parser"
+    },
+    {
       "id": "ludo-game",
       "name": "Private Ludo",
       "category": "Game",
@@ -880,7 +922,7 @@
           "label": "Demo App",
           "url": "https://sazz-world.vercel.app"
         },
-         {
+        {
           "label": "Client App",
           "url": "https://sazz-world.onrender.com"
         }
