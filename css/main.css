@@ -800,7 +800,16 @@ html { scroll-behavior: auto; }
 .award-list .ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #fde68a, #f59e0b); color: #4a2a00; }
 .award-list .ico i { margin: 0; }
 /* ---------- Print / PDF: classic one-column resume, always light, A4 ---------- */
-@page { size: A4; margin: 12mm 14mm 15mm; }
+@page {
+  size: A4; margin: 12mm 14mm 15mm;
+  /* defining these boxes replaces the browser's own date / title / URL header and footer */
+  @top-left { content: ""; }
+  @top-center { content: ""; }
+  @top-right { content: ""; }
+  @bottom-left { content: "https://786riyaz.github.io/OnlineCV"; font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
+  @bottom-center { content: ""; }
+  @bottom-right { content: counter(page) "/" counter(pages); font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
+}
 @media print {
 :root, :root[data-theme="dark"], :root[data-theme="light"] {
 --bg: #fff; --surface: #fff; --surface-2: #fff; --surface-3: #eee;
@@ -832,11 +841,11 @@ body { background: #fff !important; color: #000; font-size: 10pt; line-height: 1
 .ph-line a { color: #1a56c4; font-weight: 700; text-decoration: underline; }
 /* sections */
 .panel, .section-panel { padding: 0; margin: 0 0 11px; border: 0; border-radius: 0; background: none; }
-.section-heading { display: block; margin: 0 0 4px; padding: 2px 9px; background: #bcbcbc; color: #000; font-size: 11.5pt; font-weight: 700; border-radius: 0; break-after: avoid; }
+.section-heading { display: block; margin: 0 0 4px; padding: 2px 9px; background: #bcbcbc; -webkit-print-color-adjust: exact; print-color-adjust: exact; color: #000; font-size: 11.5pt; font-weight: 700; border-radius: 0; break-after: avoid; }
 .section-heading::before { display: none; }
 .panel > p, .panel p, li { color: #000; }
 p { margin: 0 0 3px; }
-p, li { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+p, li { text-align: justify; text-justify: inter-word; hyphens: manual; -webkit-hyphens: manual; overflow-wrap: break-word; }
 #summary > p { padding: 0 6px; }
 a { color: #1a56c4; text-decoration: underline; }
 li + li { margin-top: 1px; }
@@ -882,6 +891,44 @@ p strong, li strong { color: #000; }
 .print-qr { display: block; break-before: page; text-align: center; padding-top: 6mm; }
 .qr-block { margin: 0 0 14mm; }
 .qr-block h2 { margin: 0 0 4px; font-size: 20pt; font-weight: 700; text-decoration: underline; color: #000; }
-.qr-block img { display: block; width: 62mm; height: 62mm; margin: 0 auto 3px; }
+.qr-block img { display: block; width: 90mm; height: 90mm; margin: 0 auto 3px; }
 .qr-block a { font-size: 11pt; color: #1a56c4; }
+/* ---------- portfolio page ---------- */
+#services .row, #portfolio .row, #projectsGrid { display: block; margin: 0; }
+#services .row > *, #portfolio .row > *, #projectsGrid > * { display: block !important; width: 100%; max-width: 100%; margin: 0 0 7px; padding: 0 6px; opacity: 1 !important; transform: none !important; animation: none !important; }
+#about .row { display: block; margin: 0; }
+#about .row > * { width: 100%; max-width: 100%; padding: 0; }
+#about p { padding: 0 6px; }
+#about .row > .text-center, .about-photo, #about .section-heading ~ div, .service-icon, .card-img-top, .project-carousel-wrap, .filter-bar, #projects .card button, #projects > div p.text-muted { display: none !important; }
+#projects > div.d-flex { display: block !important; margin: 0 !important; }
+#projects > div.d-flex .section-heading { margin: 0 0 4px !important; }
+.service-tile, #portfolio .card, #projectsGrid .card { display: block; height: auto; padding: 0; margin: 0; border: 0; background: none; overflow: visible; }
+#portfolio .card-body, #projectsGrid .card-body { display: block; padding: 0; }
+.service-tile h3, .card h3, .card .card-title, .card h4, .card h5 { margin: 0 0 1px !important; font-size: 10.4pt; font-weight: 700; color: #000; break-after: avoid; }
+#services p, #portfolio p, #projectsGrid p, #about p { margin: 0 0 2px !important; color: #000; }
+#projectsGrid .card a.btn { display: inline; margin: 0 10px 0 0; padding: 0; border: 0; background: none; color: #1a56c4 !important; font-size: 10pt; font-weight: 700; text-transform: none; text-decoration: underline; }
+.service-tile, #portfolio .card, #projectsGrid .card { break-inside: avoid; }
+/* divider between projects */
+#portfolio .row > *, #projectsGrid > * { border-bottom: 1px solid #999; padding-bottom: 7px; }
+#portfolio .row > *:last-child, #projectsGrid > *:last-child { border-bottom: 0; }
+/* demo logins and sample queries */
+.cred-block { margin: 3px 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.cred-title { display: block; margin: 0; font-size: 10pt; font-weight: 700; letter-spacing: 0; text-transform: none; color: #000; }
+.cred-row, .cred-row + .cred-row { display: flex; flex-wrap: wrap; gap: 0 14px; padding: 0; border: 0; }
+.cred-role { min-width: 55px; padding: 0; background: none; font-size: 10pt; text-align: left; color: #000; }
+.cred-field small { position: static; font-size: 10pt; text-transform: none; letter-spacing: 0; color: #000; }
+.cred-field small::after { content: ":"; }
+.cred-field code { flex: none; padding: 0; background: none; font-size: 10pt; color: #000; }
+.cred-title:has(+ .cred-row) { display: none; } /* avoids "Demo login" printing twice */
+/* ---------- resume: roomier spacing, still 2 pages + QR page ---------- */
+.resume-container .section-panel, .resume-container .panel { margin-bottom: 20px; }
+.resume-container .section-heading { margin-bottom: 8px; }
+.resume-container .timeline-card { margin-bottom: 12px; }
+.resume-container #education .timeline-card { margin-bottom: 7px; }
+.resume-container li { margin-bottom: 2.5px; }
+/* ---------- portfolio: justified card text, sample queries in two borderless columns ---------- */
+.card .card-text, #about p, #services p { text-align: justify !important; text-justify: inter-word; }
+.cred-block .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 24px; margin-top: 3px; }
+.cred-block .chips .chip { display: list-item; list-style: disc inside; font-size: 10pt; white-space: normal; text-align: left; }
+.cred-block .chips .chip::after { content: none !important; }
 }

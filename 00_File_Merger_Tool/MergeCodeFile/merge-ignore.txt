@@ -9,23 +9,21 @@ dist
 build
 =============================================================
 Documentations ::: 
-000 Docs
-000 UT
 III_README.md
 =============================================================
 Uploaded Images and Other Images :::
-public
-storage
-favicon.ico
+og-image.png
+apple-touch-icon.png
 =============================================================
 Development Files ::: 
+000_OLD_Versions
 III_package.json
 package-lock.json
 =============================================================
 Merge Files ::: 
-merge-ignore.txt
-Merged Files.txt
-mergeFiles.js
+III_00_File_Merger_Tool
+III_merge-ignore.txt
+III_mergeFiles.js
 =============================================================
 Generally Ignoring
 .gitignore
@@ -36,21 +34,12 @@ postcss.config.mjs
 tsconfig.json
 .env.local
 =============================================================
-00_File_Merger_Tool_III
-00_Old_Versions
-000_Restaurant_Data
-00_SRS
-00_UT
-utils
-Database
-III_logs
-III_globals.css
-000 Riyaz Notes.md
-New UI HTML
 tsconfig.tsbuildinfo
-00_Pending_Things
-000_Menu_Version
-Portfolio Projects Details.md
+III_00_Pending_Things
 RiyazKhan_Pathan_Resume.pdf
 images
-000_OLD_Version
+font-awesome
+aos.css
+mdb.min.css
+aos.js
+mdb.min.js

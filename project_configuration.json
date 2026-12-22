@@ -985,10 +985,9 @@
       ],
       "imageFallback": "Hommer AI Commerce Chatbot",
       "hints": [
-        "I want to buy washing machine",
-        "I want to buy mixer",
         "I want floor standing AC",
         "Details of ID 001.009.001.005",
+        "I want to buy mixer / I want to buy washing machine",
         "Add product 001.009.001.005 to my cart"
       ],
       "hintsTitle": "Sample queries"
