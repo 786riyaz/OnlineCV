@@ -38,4 +38,18 @@
     document.title = /portfolio/i.test(location.pathname) ? 'RiyazKhan_Pathan_Portfolio' : 'RiyazKhan_Pathan_Resume';
   });
   window.addEventListener('afterprint', function () { document.title = title; });
+
+  // shorter download labels on the project title line (PDF only)
+  var renamed = [];
+  window.addEventListener('beforeprint', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('#projectsGrid .card-actions a'), function (a) {
+      var text = a.textContent;
+      var short = /apk/i.test(text) ? 'APK File' : /windows|exe/i.test(text) ? 'EXE File' : '';
+      if (short && text !== short) { renamed.push([a, text]); a.textContent = short; }
+    });
+  });
+  window.addEventListener('afterprint', function () {
+    renamed.forEach(function (r) { r[0].textContent = r[1]; });
+    renamed = [];
+  });
 })();

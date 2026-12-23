@@ -343,16 +343,12 @@
       "videos": [],
       "links": [
         {
-          "label": "Download APK",
+          "label": "APK file",
           "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Habit_Tracker_1"
         },
         {
-          "label": "Download for Windows",
+          "label": "EXE file",
           "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Habit_Tracker_1"
-        },
-        {
-          "label": "View App",
-          "url": "https://habit-tracker-riyaz.vercel.app/tracker"
         }
       ],
       "highlights": [
@@ -892,7 +888,7 @@
       ],
       "links": [
         {
-          "label": "View presentation",
+          "label": "View Presentation",
           "url": "https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2F786riyaz.github.io%2FOnlineCV%2Fimages%2FFreelance_Projects%2FSmart_City%2F00_Smart_City-Technothon_PPT.pptx"
         },
         {
@@ -987,7 +983,8 @@
       "hints": [
         "I want floor standing AC",
         "Details of ID 001.009.001.005",
-        "I want to buy mixer / I want to buy washing machine",
+        "I want to buy washing machine",
+        "I want to buy mixer",
         "Add product 001.009.001.005 to my cart"
       ],
       "hintsTitle": "Sample queries"

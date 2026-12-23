@@ -932,3 +932,28 @@ p strong, li strong { color: #000; }
 .cred-block .chips .chip { display: list-item; list-style: disc inside; font-size: 10pt; white-space: normal; text-align: left; }
 .cred-block .chips .chip::after { content: none !important; }
 }
+
+/* ---------- Screen only: justified text, capsule rows that reach both edges ---------- */
+@media screen {
+  .panel p, .panel li, .card-text, .detail-desc {
+    text-align: justify !important; text-justify: inter-word;
+    hyphens: manual; overflow-wrap: break-word;
+  }
+  .chips, .project-tags { justify-content: space-between; }
+  .chips > .chip, .project-tags > .project-tag { flex: 1 1 auto; justify-content: center; text-align: center; }
+}
+/* filter capsules: stretch too, except on phones where the bar scrolls sideways */
+@media screen and (min-width: 768px) {
+  .filter-bar > .filter-btn { flex: 1 1 auto; justify-content: center; }
+}
+
+/* ---------- Portfolio PDF: title, links and category on one line ---------- */
+@media print {
+  #projectsGrid .card-body { display: flex !important; flex-direction: row !important; flex-wrap: wrap; align-items: baseline; column-gap: 18px; }
+  #projectsGrid .card-body > div:first-child { display: contents !important; }
+  #projectsGrid .card-body > * { flex: 0 0 100%; order: 4; }
+  #projectsGrid .card-body .card-title { flex: 0 1 auto; order: 1; }
+  #projectsGrid .card-body .card-actions { display: flex !important; flex: 0 1 auto; flex-wrap: wrap; align-items: baseline; gap: 0 18px; order: 2; margin: 0; padding: 0; border: 0; }
+  #projectsGrid .card-body .card-actions a.btn { margin: 0; }
+  #projectsGrid .card-body .badge { flex: 0 0 auto; order: 3; margin: 0 0 0 auto; padding: 0; background: none !important; }
+}
