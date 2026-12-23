@@ -44,7 +44,7 @@
   window.addEventListener('beforeprint', function () {
     Array.prototype.forEach.call(document.querySelectorAll('#projectsGrid .card-actions a'), function (a) {
       var text = a.textContent;
-      var short = /apk/i.test(text) ? 'APK File' : /windows|exe/i.test(text) ? 'EXE File' : '';
+      var short = /standalone/i.test(text) ? text : /apk/i.test(text) ? 'APK File' : /windows|exe/i.test(text) ? 'EXE File' : ''; 
       if (short && text !== short) { renamed.push([a, text]); a.textContent = short; }
     });
   });

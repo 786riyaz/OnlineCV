@@ -22,7 +22,34 @@
   "resumePdf": "RiyazKhan_Pathan_Resume.pdf",
   "print": {
     "title": "Technical Consultant",
-    "showDateOfBirth": true,
+    "showDateOfBirth": false,
     "dateOfBirth": "11 December 1999"
-  }
+  },
+  "featured": [
+    {
+      "id": "tohfa-public",
+      "problem": "Citizens needed a simple way to report civic issues and track them.",
+      "role": "Sole full-stack developer: requirements, UI, back end, database and hosting.",
+      "result": ""
+    },
+    {
+      "id": "sazz-world-client",
+      "problem": "A restaurant needed live ordering with kitchen and customer displays.",
+      "role": "Sole full-stack developer: requirements, UI, back end, database and hosting.",
+      "result": ""
+    },
+    {
+      "id": "kaya-yoga",
+      "problem": "A studio needed members, schedules, billing and analytics in one place.",
+      "role": "Sole full-stack developer: requirements, UI, back end, database and hosting.",
+      "result": ""
+    },
+    {
+      "id": "hommer-ai",
+      "problem": "Shoppers needed to find and buy products by chatting in natural language.",
+      "role": "Sole full-stack developer: requirements, UI, back end, database and hosting.",
+      "result": ""
+    }
+  ],
+  "goatcounter": "786riyaz"
 }

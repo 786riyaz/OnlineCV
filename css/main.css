@@ -801,14 +801,14 @@ html { scroll-behavior: auto; }
 .award-list .ico i { margin: 0; }
 /* ---------- Print / PDF: classic one-column resume, always light, A4 ---------- */
 @page {
-  size: A4; margin: 12mm 14mm 15mm;
-  /* defining these boxes replaces the browser's own date / title / URL header and footer */
-  @top-left { content: ""; }
-  @top-center { content: ""; }
-  @top-right { content: ""; }
-  @bottom-left { content: "https://786riyaz.github.io/OnlineCV"; font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
-  @bottom-center { content: ""; }
-  @bottom-right { content: counter(page) "/" counter(pages); font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
+size: A4; margin: 12mm 14mm 15mm;
+/* defining these boxes replaces the browser's own date / title / URL header and footer */
+@top-left { content: ""; }
+@top-center { content: ""; }
+@top-right { content: ""; }
+@bottom-left { content: "https://786riyaz.github.io/OnlineCV"; font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
+@bottom-center { content: ""; }
+@bottom-right { content: counter(page) "/" counter(pages); font: 9px "Times New Roman", "Liberation Serif", serif; color: #000; }
 }
 @media print {
 :root, :root[data-theme="dark"], :root[data-theme="light"] {
@@ -932,28 +932,58 @@ p strong, li strong { color: #000; }
 .cred-block .chips .chip { display: list-item; list-style: disc inside; font-size: 10pt; white-space: normal; text-align: left; }
 .cred-block .chips .chip::after { content: none !important; }
 }
-
 /* ---------- Screen only: justified text, capsule rows that reach both edges ---------- */
 @media screen {
-  .panel p, .panel li, .card-text, .detail-desc {
-    text-align: justify !important; text-justify: inter-word;
-    hyphens: manual; overflow-wrap: break-word;
-  }
-  .chips, .project-tags { justify-content: space-between; }
-  .chips > .chip, .project-tags > .project-tag { flex: 1 1 auto; justify-content: center; text-align: center; }
+.panel p, .panel li, .card-text, .detail-desc {
+text-align: justify !important; text-justify: inter-word;
+hyphens: manual; overflow-wrap: break-word;
+}
+.chips, .project-tags { justify-content: space-between; }
+.chips > .chip, .project-tags > .project-tag { flex: 1 1 auto; justify-content: center; text-align: center; }
 }
 /* filter capsules: stretch too, except on phones where the bar scrolls sideways */
 @media screen and (min-width: 768px) {
-  .filter-bar > .filter-btn { flex: 1 1 auto; justify-content: center; }
+.filter-bar > .filter-btn { flex: 1 1 auto; justify-content: center; }
 }
-
 /* ---------- Portfolio PDF: title, links and category on one line ---------- */
 @media print {
-  #projectsGrid .card-body { display: flex !important; flex-direction: row !important; flex-wrap: wrap; align-items: baseline; column-gap: 18px; }
-  #projectsGrid .card-body > div:first-child { display: contents !important; }
-  #projectsGrid .card-body > * { flex: 0 0 100%; order: 4; }
-  #projectsGrid .card-body .card-title { flex: 0 1 auto; order: 1; }
-  #projectsGrid .card-body .card-actions { display: flex !important; flex: 0 1 auto; flex-wrap: wrap; align-items: baseline; gap: 0 18px; order: 2; margin: 0; padding: 0; border: 0; }
-  #projectsGrid .card-body .card-actions a.btn { margin: 0; }
-  #projectsGrid .card-body .badge { flex: 0 0 auto; order: 3; margin: 0 0 0 auto; padding: 0; background: none !important; }
+#projectsGrid .card-body { display: flex !important; flex-direction: row !important; flex-wrap: wrap; align-items: baseline; column-gap: 18px; }
+#projectsGrid .card-body > div:first-child { display: contents !important; }
+#projectsGrid .card-body > * { flex: 0 0 100%; order: 4; }
+#projectsGrid .card-body .card-title { flex: 0 1 auto; order: 1; }
+#projectsGrid .card-body .card-actions { display: flex !important; flex: 0 1 auto; flex-wrap: wrap; align-items: baseline; gap: 0 18px; order: 2; margin: 0; padding: 0; border: 0; }
+#projectsGrid .card-body .card-actions a.btn { margin: 0; }
+#projectsGrid .card-body .badge { flex: 0 0 auto; order: 3; margin: 0 0 0 auto; padding: 0; background: none !important; }
+}
+/* ---------- Collapsed capsules, featured projects, search ---------- */
+.tag-more { flex: 1 1 auto; padding: .2rem .7rem; border-radius: 999px; border: 1px dashed var(--border-strong); background: transparent; color: var(--accent-ink); font-size: .72rem; font-weight: 700; cursor: pointer; }
+.featured-box { margin: 0 0 1rem; padding: .7rem .9rem; border-left: 3px solid var(--warm); border-radius: 10px; background: var(--surface-2); }
+.featured-box p { margin: 0; font-size: .9rem; }
+.featured-label { font-size: .75rem; font-weight: 700; color: var(--warm); }
+.project-search { width: 100%; margin: 0 0 1.5rem; padding: .7rem 1rem; border-radius: 12px; border: 1px solid var(--border-strong); background: var(--surface-2); color: var(--text); }
+@media screen {
+.project-tags:not(.open) > .tag-extra, .project-col.search-hidden { display: none !important; }
+}
+/* phones: left-aligned text and natural-size capsules read better */
+@media screen and (max-width: 600px) {
+.panel p, .panel li, .card-text, .detail-desc { text-align: left !important; }
+.chips, .project-tags { justify-content: flex-start; }
+.chips > .chip, .project-tags > .project-tag, .project-tags > .tag-more { flex: 0 1 auto; }
+}
+@media print {
+.tag-more { display: none; }
+.featured-box { margin: 3px 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.featured-box p { font-size: 10pt; }
+.featured-label { display: none; }
+}
+
+/* ---------- Cards with several links: one "Links" button keeps the action row on one line ---------- */
+.links-toggle i { margin: 0 0 0 .4rem !important; transition: transform .2s; }
+.links-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
+.card-actions > .btn-icon { order: 1; }
+.links-menu { order: 2; flex: 0 0 100%; display: flex; flex-direction: column; gap: .5rem; }
+.links-menu[hidden] { display: none; }
+.links-menu .btn { justify-content: center; margin: 0; }
+@media print {
+  #projectsGrid .links-menu, #projectsGrid .links-menu[hidden] { display: contents !important; }
 }

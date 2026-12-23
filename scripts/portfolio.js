@@ -236,11 +236,21 @@
         return '<span class="project-tag">' + escapeHtml(t) + "</span>";
       })
       .join("");
-    var linksHtml = (project.links || [])
+    var links = project.links || [];
+    var linksHtml = links
       .map(function (link) {
         return '<a class="btn btn-sm btn-outline-info" href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(link.label) + "</a>";
       })
       .join("");
+
+    // Two or more links would wrap onto several rows, so they sit behind one button
+    if (links.length > 1) {
+      var menuId = "links-" + escapeHtml(project.id);
+      linksHtml =
+        '<button type="button" class="btn btn-sm btn-outline-info links-toggle" aria-expanded="false" aria-controls="' + menuId + '">Links (' + links.length + ')<i class="fas fa-chevron-down" aria-hidden="true"></i></button>' +
+        '<div class="links-menu" id="' + menuId + '" hidden>' + linksHtml + "</div>";
+    }
+
     var awardHtml = project.award ? '<span class="award-ribbon"><i class="fas fa-trophy"></i>' + escapeHtml(project.award) + "</span>" : "";
     var wrapAttrs = hasImages ? ' role="button" tabindex="0" aria-label="View screenshots of ' + name + '"' : ' style="cursor:default"';
     return (
@@ -770,6 +780,13 @@
     });
     var grid = document.getElementById("projectsGrid");
     grid.innerHTML = projects.map(buildCard).join("");
+    grid.addEventListener("click", function (e) {
+      var toggle = e.target.closest(".links-toggle");
+      if (!toggle) return;
+      var open = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.nextElementSibling.hidden = !open;
+    });
     buildFilters();
     setupCardCarousels();
     if (location.hash) setTimeout(goToHash, 150);
