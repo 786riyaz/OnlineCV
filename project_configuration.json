@@ -1,4 +1,25 @@
 {
+  "order": [
+    "TOHFA Public Application",
+    "Sazz World Order Desk",
+    "Kaya Yoga Platform",
+    "Hommer AI Commerce Chatbot",
+
+    "TOHFA Admin Application",
+    "Kaya Yoga Booking",
+    "Daily Habit & Activity Tracker - Web",
+    "Daily Habit & Activity Tracker - Mobile & Desktop App",
+    "Learning Manager (LMS)",
+    "Real Electronics TV Repair Website",
+    "NV Mukhwas",
+    "Iram Wellness Zone",
+    "Smart City Project",
+    "AI Resume Parser",
+    "Private Ludo",
+    "Baat-Chit",
+    "Netflix Clone",
+    "Sazz World Order Desk - Demo"
+  ],
   "projects": [
     {
       "id": "tohfa-public",

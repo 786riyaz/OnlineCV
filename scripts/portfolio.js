@@ -773,6 +773,25 @@
     goToHash();
   });
   /* ---------------- boot ---------------- */
+  /* "order" in project_configuration.json lists project names (or ids) in display order.
+     Projects that are not listed keep their file order and appear after the listed ones. */
+  function applyOrder(list, order) {
+    var remaining = list.slice();
+    var sorted = [];
+    (order || []).forEach(function (key) {
+      var wanted = String(key).trim().toLowerCase();
+      for (var i = 0; i < remaining.length; i++) {
+        var p = remaining[i];
+        if (String(p.id).toLowerCase() === wanted || String(p.name).trim().toLowerCase() === wanted) {
+          sorted.push(remaining.splice(i, 1)[0]);
+          return;
+        }
+      }
+      console.warn('No project matches "' + key + '" in the order list');
+    });
+    return sorted.concat(remaining);
+  }
+
   function renderProjects(list) {
     projects = list;
     projects.forEach(function (p) {
@@ -796,7 +815,8 @@
       return res.json();
     })
     .then(function (data) {
-      renderProjects(data.projects || []);
+      if (data.order && data.order.length) document.getElementById("projectsGrid").setAttribute("data-custom-order", "");
+      renderProjects(applyOrder(data.projects || [], data.order));
     })
     .catch(function (err) {
       document.getElementById("projectsGrid").innerHTML = '<p class="text-muted">Unable to load projects right now.</p>';
