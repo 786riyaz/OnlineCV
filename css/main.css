@@ -964,12 +964,6 @@ hyphens: manual; overflow-wrap: break-word;
 @media screen {
 .project-tags:not(.open) > .tag-extra, .project-col.search-hidden { display: none !important; }
 }
-/* phones: left-aligned text and natural-size capsules read better */
-@media screen and (max-width: 600px) {
-.panel p, .panel li, .card-text, .detail-desc { text-align: left !important; }
-.chips, .project-tags { justify-content: flex-start; }
-.chips > .chip, .project-tags > .project-tag, .project-tags > .tag-more { flex: 0 1 auto; }
-}
 @media print {
 .tag-more { display: none; }
 .featured-box { margin: 3px 0; padding: 0; border: 0; border-radius: 0; background: none; }
