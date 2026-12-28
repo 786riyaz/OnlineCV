@@ -236,11 +236,21 @@
         return '<span class="project-tag">' + escapeHtml(t) + "</span>";
       })
       .join("");
-    var linksHtml = (project.links || [])
+    var links = project.links || [];
+    var linksHtml = links
       .map(function (link) {
         return '<a class="btn btn-sm btn-outline-info" href="' + escapeHtml(link.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(link.label) + "</a>";
       })
       .join("");
+
+    // Two or more links would wrap onto several rows, so they sit behind one button
+    if (links.length > 1) {
+      var menuId = "links-" + escapeHtml(project.id);
+      linksHtml =
+        '<button type="button" class="btn btn-sm btn-outline-info links-toggle" aria-expanded="false" aria-controls="' + menuId + '">Links (' + links.length + ')<i class="fas fa-chevron-down" aria-hidden="true"></i></button>' +
+        '<div class="links-menu" id="' + menuId + '" hidden>' + linksHtml + "</div>";
+    }
+
     var awardHtml = project.award ? '<span class="award-ribbon"><i class="fas fa-trophy"></i>' + escapeHtml(project.award) + "</span>" : "";
     var wrapAttrs = hasImages ? ' role="button" tabindex="0" aria-label="View screenshots of ' + name + '"' : ' style="cursor:default"';
     return (
@@ -763,6 +773,25 @@
     goToHash();
   });
   /* ---------------- boot ---------------- */
+  /* "order" in project_configuration.json lists project names (or ids) in display order.
+     Projects that are not listed keep their file order and appear after the listed ones. */
+  function applyOrder(list, order) {
+    var remaining = list.slice();
+    var sorted = [];
+    (order || []).forEach(function (key) {
+      var wanted = String(key).trim().toLowerCase();
+      for (var i = 0; i < remaining.length; i++) {
+        var p = remaining[i];
+        if (String(p.id).toLowerCase() === wanted || String(p.name).trim().toLowerCase() === wanted) {
+          sorted.push(remaining.splice(i, 1)[0]);
+          return;
+        }
+      }
+      console.warn('No project matches "' + key + '" in the order list');
+    });
+    return sorted.concat(remaining);
+  }
+
   function renderProjects(list) {
     projects = list;
     projects.forEach(function (p) {
@@ -770,6 +799,13 @@
     });
     var grid = document.getElementById("projectsGrid");
     grid.innerHTML = projects.map(buildCard).join("");
+    grid.addEventListener("click", function (e) {
+      var toggle = e.target.closest(".links-toggle");
+      if (!toggle) return;
+      var open = toggle.getAttribute("aria-expanded") !== "true";
+      toggle.setAttribute("aria-expanded", String(open));
+      toggle.nextElementSibling.hidden = !open;
+    });
     buildFilters();
     setupCardCarousels();
     if (location.hash) setTimeout(goToHash, 150);
@@ -779,7 +815,8 @@
       return res.json();
     })
     .then(function (data) {
-      renderProjects(data.projects || []);
+      if (data.order && data.order.length) document.getElementById("projectsGrid").setAttribute("data-custom-order", "");
+      renderProjects(applyOrder(data.projects || [], data.order));
     })
     .catch(function (err) {
       document.getElementById("projectsGrid").innerHTML = '<p class="text-muted">Unable to load projects right now.</p>';
