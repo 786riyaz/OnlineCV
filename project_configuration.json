@@ -4,11 +4,12 @@
     "Sazz World Order Desk",
     "Kaya Yoga Platform",
     "Hommer AI Commerce Chatbot",
-
     "TOHFA Admin Application",
     "Kaya Yoga Booking",
     "Daily Habit & Activity Tracker - Web",
     "Daily Habit & Activity Tracker - Mobile & Desktop App",
+    "Personal Task Manager - Web",
+    "Personal Task Manager - Mobile & Desktop App",
     "Learning Manager (LMS)",
     "Real Electronics TV Repair Website",
     "NV Mukhwas",
@@ -260,7 +261,7 @@
       "category": "Productivity",
       "group": "Web Apps",
       "summary": "An installable (PWA) habit, routine and task tracker built with Next.js 16 and Supabase, with secure sign-in and live data shared with its Android and Windows apps, deployed on Vercel.",
-      "description": "Daily Routine Tracker is a habit, routine and task tracking web app built with Next.js 16, React 19 and Supabase. One account works across the web, Android and Windows editions, which share the same data through a single Supabase project.\n\nThe Tracker page marks timed daily activities and weekday-based weekly activities for any date. ToDo offers smart lists (Tasks, Important, Planned), five categories, search, stars, optional due dates and times, and drag and drop. The Dashboard reviews completion history, Month View shows a whole month at once, and Setup defines the routine. The app has Dark, Light and Purple themes, plus JSON export and import of activities, settings and history (to-dos excluded).\n\nSign-in uses Supabase Auth with email and password, and row-level security limits every row to its owner. When several devices make changes, a three-way merge with conditional writes on the last update time keeps them from overwriting each other, and Realtime notifications refresh other devices.\n\nThe app is installable as a Progressive Web App, with a service worker and an offline fallback page.\n\nA standalone web edition is also available for people who prefer no account: it keeps all data in the browser and is hosted on GitHub Pages.",
+      "description": "Daily Routine Tracker is a habit, routine and task tracking web app built with Next.js 16, React 19 and Supabase. One account works across the web, Android and Windows editions, which share the same data through a single Supabase project.\n\nThe Tracker page marks timed daily activities and weekday-based weekly activities for any date. ToDo offers smart lists (Tasks, Important, Planned), five categories, search, stars, optional due dates and times, and drag and drop. The Dashboard reviews completion history, Month View shows a whole month at once, and Setup defines the routine. The app has Dark, Light and Purple themes, plus JSON export and import of activities, settings and history (to-dos excluded).\n\nSign-in uses Supabase Auth with email and password, and row-level security limits every row to its owner. When several devices make changes, a three-way merge with conditional writes on the last update time keeps them from overwriting each other, and Realtime notifications refresh other devices.\n\nTurning on reminders notifies at a task's due date and time, or at 9:00 AM for date-only tasks. With Web Push set up, reminders also arrive when the app is closed, and the same server job sends them to registered Android phones through Expo Push. A forgotten password can be reset from an emailed link.\n\nThe app is installable as a Progressive Web App, with a service worker and an offline fallback page.\n\nA standalone web edition is also available for people who prefer no account: it keeps all data in the browser and is hosted on GitHub Pages.",
       "technologies": [
         "Next.js 16 (App Router)",
         "React 19",
@@ -269,37 +270,57 @@
         "Supabase Realtime",
         "Row-Level Security",
         "PWA (Manifest + Service Worker)",
+        "Web Push (VAPID)",
+        "Expo Push",
         "CSS Custom Properties",
         "Vercel"
       ],
       "images": [
-        "images/Freelance_Projects/Habit_Tracker_Web/01_Activity_Tracker_Black_Theme.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/01_Activity_Tracker_Purple_Theme.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/01_Activity_Tracker_White_Theme.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/02_Activity_Tracker_Task_Marking.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/03_To_Do_List.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/04_Dashboard_Page_Review.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/05_Month_View.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/05_Setup_Page_Daily_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/05_Setup_Page_Weekly_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/06_PWA_Installation_0.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/06_PWA_Installation_1.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/06_PWA_Installation_2.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/06_PWA_Installation_3.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/07_PWA_Tracker.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/07_PWA_ToDo.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/08_Export_Data.webp",
-        "images/Freelance_Projects/Habit_Tracker_Web/09_Import_Data.webp"
+        "images/Freelance_Projects/Habit_Tracker_Web/02-tracker-dark.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/03-todo-dark.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/04-dashboard-dark.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/05-month-view-light.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/06-month-view-weekly-light.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/07-setup-daily-purple.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/08-setup-weekly-purple.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/09-setup-edit-activity-purple.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/01-sign-in.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/27-desktop-reminder-notification.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/15-app-todo.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/16-app-todo-add-task.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/17-app-todo-task-added.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/19-app-tracker-past-date.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/20-app-get-app-menu.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/11-pwa-install-prompt.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/14-pwa-installed.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/21-mobile-tracker.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/22-mobile-tracker-past-date.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/23-mobile-todo.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/24-mobile-dashboard.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/25-mobile-month-view.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/26-mobile-setup.webp"
       ],
       "videos": [],
       "links": [
         {
           "label": "View App",
-          "url": "https://habit-tracker-riyaz.vercel.app/"
+          "url": "https://habit-tracker-riyaz.vercel.app/tracker"
         },
         {
           "label": "Standalone Web (no sign-in)",
           "url": "https://786riyaz.github.io/Personal_Habit_Tracker___ReactJS/"
+        },
+        {
+          "label": "Windows App",
+          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase"
+        },
+        {
+          "label": "Android APK",
+          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase"
+        },
+        {
+          "label": "Source Code",
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___NextJS"
         }
       ],
       "highlights": [
@@ -314,6 +335,8 @@
         "Five task categories and search",
         "Optional due date and time, stars and a Completed section",
         "Drag and drop to reorder tasks or move them between lists",
+        "Due-time reminders, with Web Push when the app is closed",
+        "Password reset by email",
         "Dashboard with completion history and percentage",
         "Month View grid",
         "Dark, Light and Purple themes",
@@ -328,68 +351,65 @@
       "name": "Daily Habit & Activity Tracker - Mobile & Desktop App",
       "category": "Mobile & Desktop",
       "group": "Mobile & Desktop",
-      "summary": "A habit, routine and task tracker for Android and Windows with offline cache, native reminders and cloud sync with the web app through Supabase.",
-      "description": "A habit, routine and task tracker available as an Android app (APK) built with React Native and Expo, and as a Windows desktop app built with Electron. Both sign in to the same Supabase account as the web edition, so data is shared across phone, desktop and browser.\n\nBoth apps include a Tracker for daily and weekly activities, a ToDo list with five categories and optional due dates and times, a completion Dashboard, a Month View and a Setup screen, with Dark, Light and Purple themes.\n\nThey are offline-first after sign-in: changes are kept on the device and uploaded when the connection returns. Reminders fire at the due time, or at 9:00 AM for date-only tasks. A three-way merge with conditional writes keeps edits from different devices from overwriting each other.\n\nThe Android app supports long-press drag and drop and reminders for tasks created on other devices. The Windows app keeps running in the system tray for native notifications, can start with Windows, and offers smart lists, search, stars, notes and JSON export and import.\n\nStandalone editions of both apps are also available for use without cloud sync.",
+      "summary": "A habit, routine and task tracker for Android and Windows with native reminders and data shared with the web app through Supabase.",
+      "description": "A habit, routine and task tracker available as an Android app (APK) built with React Native and Expo, and as a Windows desktop app built with Electron and Next.js. Both sign in to the same Supabase account as the web edition, so data is shared across phone, desktop and browser.\n\nBoth apps include a Tracker for daily and weekly activities, a ToDo list with Tasks, Important and Planned views, five categories, search and optional due dates and times, a completion Dashboard, a Month View and a Setup screen, with Dark, Light and Purple themes and JSON backup of activities and history.\n\nA three-way merge with conditional writes keeps edits made on different devices from overwriting each other. Tasks are reminded at their due time, or at 9:00 AM for date-only tasks.\n\nThe Android app receives push notifications through Expo Push and Firebase Cloud Messaging, including for tasks created on the web, and schedules reminders on the phone when push is unavailable. It needs a connection to load and save. The Windows app keeps running in the system tray for native notifications and can start with Windows.\n\nStandalone editions of both apps are also available for use without cloud sync.",
       "technologies": [
-        "React Native (Expo SDK 58)",
-        "Electron 41",
+        "React Native 0.88",
+        "Expo SDK 58",
+        "Electron 42",
+        "Next.js 16 (static export)",
         "React 19",
-        "Vite 7",
         "Supabase Auth",
         "Supabase Postgres",
         "Supabase Realtime",
-        "AsyncStorage",
-        "localStorage",
-        "expo-notifications",
+        "Expo Push",
+        "Firebase Cloud Messaging",
         "Android APK (EAS Build)",
         "Windows Installer (Electron Forge)"
       ],
       "images": [
-        "images/Freelance_Projects/Habit_Tracker_App/00_Application_Icon.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/00_Login_Page.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/11_Tacker-Dark.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/11_Tacker-Light.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/11_Tacker-Purple.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/12_Tracker_Page.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/21_ToDo-Add_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/22_ToDo-Add_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/23_ToDo-Task_Completion.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/24_ToDo-Task_OverDue.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/25_ToDo-Delete_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/25_ToDo-Notification.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/31_Dashboard_Page.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/32_Dashboard_Page.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/41_Month_View.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/51_Setup-Daily_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/51_Setup-Weekly_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/52_Setup-Adding_Daily_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/52_Setup-Edit_Daily_Task.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/53_Setup-Adding_Weekly_Task_1.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/53_Setup-Adding_Weekly_Task_2.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/54_Setup-Delete_Task.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/00_Login.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/01_Tracker-Dark.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/01_Tracker-Light.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/01_Tracker-Purple.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/02_ToDo.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/04_Dashboard.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/05_MonthView_1.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/05_MonthView_2.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/06_Setup.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/07_Setup_Adding_Activity.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/08_Setup_Adding_Activity.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/08_Setup_Weekly_Activity.webp",
-        "images/Personal_Projects/Activity_Tracker_Desktop/09_Notification.webp"
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/04-tracker-daily-activities.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/06-todo-all-tasks.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/07-todo-personal-category.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/09-dashboard-daily-summary.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/10-dashboard-weekly-tasks.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/11-month-view-daily.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/12-month-view-weekly.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/13-setup-daily-activities.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/14-setup-weekly-activities.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/15-setup-edit-activity.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/16-get-app-menu-purple-theme.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/02-tracker-task-reminder.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/01-sign-in.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/02-tracker-dark.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/03-tracker-light.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/04-todo-all-tasks.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/05-todo-new-task.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/06-todo-important.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/07-dashboard.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/08-month-view.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/09-setup-daily.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/10-setup-weekly.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/11-setup-edit-activity.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/12-menu.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/13-get-app.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/14-notification-banner.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/01-sign-in.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Android/16-app-icon.webp"
       ],
       "videos": [],
       "links": [
         {
-          "label": "APK file (Cloud Sync)",
-          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Habit_Tracker_1_SupaBase"
+          "label": "Android APK (Cloud Sync)",
+          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase"
         },
         {
-          "label": "EXE file (Cloud Sync)",
-          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Habit_Tracker_2_SupaBase"
+          "label": "Windows EXE (Cloud Sync)",
+          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase"
+        },
+        {
+          "label": "Web App",
+          "url": "https://habit-tracker-riyaz.vercel.app/tracker"
         },
         {
           "label": "Standalone APK",
@@ -398,29 +418,215 @@
         {
           "label": "Standalone EXE",
           "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Habit_Tracker_1"
+        },
+        {
+          "label": "Android Source",
+          "url": "https://github.com/786riyaz/React_Native___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase"
+        },
+        {
+          "label": "Windows Source",
+          "url": "https://github.com/786riyaz/Electron___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase"
         }
       ],
       "highlights": [
         "One account across Android, Windows and web",
-        "Offline-first with pending changes uploaded on reconnect",
         "Conflict-aware three-way merge with conditional writes",
         "Row-level security through Supabase",
         "Daily and weekly routine tracking",
-        "ToDo list with five categories",
+        "Tasks, Important and Planned views with search",
+        "Five task categories and drag to reorder",
         "Optional due date and time for tasks",
         "Reminders at due time (9:00 AM for date-only tasks)",
         "Dashboard and Month View",
         "Dark, Light and Purple themes",
-        "Android long-press drag and drop with auto-scroll",
-        "Android reminders for tasks created on other devices",
+        "JSON backup export and import (to-dos excluded)",
+        "Android push notifications with on-phone fallback",
         "Android overdue task highlighting",
+        "Password reset by email",
         "Windows system tray with native notifications",
         "Optional start with Windows",
-        "Windows smart lists, search, stars and notes",
-        "Windows JSON export and import (to-dos excluded)",
         "Standalone APK and EXE editions available"
       ],
       "imageFallback": "Daily Habit Tracker"
+    },
+    {
+      "id": "personal-task-manager",
+      "name": "Personal Task Manager - Web",
+      "category": "Productivity",
+      "group": "Web Apps",
+      "summary": "An installable, offline-capable task manager with lists, groups, subtasks, calendar and reminders, built with React and Supabase and shared with its Windows and Android apps.",
+      "description": "Personal Task Manager is a task planner similar to Microsoft To Do, with two main differences: tasks can be organised into groups within a list, and a task can span multiple lines. It is a React and TypeScript single-page application that stores data in Supabase, so one account works on the web, Windows and Android.\n\nMy Day collects today's work with suggestions from yesterday and tasks due today. Important, Planned, Calendar, Search, a weekly report and a Trash view cover the rest. Tasks support subtasks, due date and time, reminders, repeat, progress and a Work on this now marker, with drag and drop between lists and groups.\n\nChanges appear immediately, are queued in the browser while offline and are sent when the connection returns. The app installs as a Progressive Web App. Reminders are checked by the open tab, and with server push set up (Supabase Edge Function and pg_cron) they arrive even when the site is closed.",
+      "technologies": [
+        "React 18",
+        "TypeScript 5",
+        "Vite 6",
+        "Tailwind CSS 4",
+        "TanStack Query 5",
+        "dnd-kit",
+        "Supabase (Auth, Postgres, Edge Functions)",
+        "Web Push (VAPID)",
+        "PWA",
+        "GitHub Pages (GitHub Actions)"
+      ],
+      "images": [
+        "images/Freelance_Projects/Task_Manager_Web/01-my-day-dark.webp",
+        "images/Freelance_Projects/Task_Manager_Web/09-my-day-light.webp",
+        "images/Freelance_Projects/Task_Manager_Web/02-important.webp",
+        "images/Freelance_Projects/Task_Manager_Web/03-planned.webp",
+        "images/Freelance_Projects/Task_Manager_Web/04-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_Web/05-weekly-report.webp",
+        "images/Freelance_Projects/Task_Manager_Web/06-trash.webp",
+        "images/Freelance_Projects/Task_Manager_Web/07-list-with-groups.webp",
+        "images/Freelance_Projects/Task_Manager_Web/08-list-completed-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/16-app-task-details.webp",
+        "images/Freelance_Projects/Task_Manager_Web/20-add-task-with-schedule.webp",
+        "images/Freelance_Projects/Task_Manager_Web/21-task-subtasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/22-working-on-now.webp",
+        "images/Freelance_Projects/Task_Manager_Web/19-delete-undo.webp",
+        "images/Freelance_Projects/Task_Manager_Web/10-backup-and-cleanup.webp",
+        "images/Freelance_Projects/Task_Manager_Web/15-app-my-day-light.webp",
+        "images/Freelance_Projects/Task_Manager_Web/17-notifications-enabled.webp",
+        "images/Freelance_Projects/Task_Manager_Web/23-reminder-notification.webp",
+        "images/Freelance_Projects/Task_Manager_Web/24-due-time-notification.webp",
+        "images/Freelance_Projects/Task_Manager_Web/31-first-run.webp",
+        "images/Freelance_Projects/Task_Manager_Web/32-sign-in.webp",
+        "images/Freelance_Projects/Task_Manager_Web/30-mobile-my-day.webp",
+        "images/Freelance_Projects/Task_Manager_Web/29-mobile-important.webp",
+        "images/Freelance_Projects/Task_Manager_Web/28-mobile-planned.webp",
+        "images/Freelance_Projects/Task_Manager_Web/26-mobile-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_Web/27-mobile-calendar-week.webp",
+        "images/Freelance_Projects/Task_Manager_Web/25-mobile-menu.webp"
+      ],
+      "videos": [],
+      "links": [
+        {
+          "label": "View App",
+          "url": "https://786riyaz.github.io/Personal_Task_Manager___React_JS/"
+        },
+        {
+          "label": "Windows App",
+          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+        },
+        {
+          "label": "Android APK",
+          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+        },
+        {
+          "label": "Source Code",
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___React_JS"
+        }
+      ],
+      "highlights": [
+        "Lists with task groups",
+        "Multiline tasks and subtasks",
+        "My Day, Important and Planned views",
+        "Calendar with week and month views",
+        "Daily, weekly and monthly repeat",
+        "Progress from 0 to 100% in steps of 10",
+        "\"Work on this now\" marker",
+        "Weekly completion report",
+        "Trash with 7-day restore and undo after delete",
+        "Offline changes queued and sent on reconnect",
+        "JSON backup export and import",
+        "Dark and light themes",
+        "Row-level security through Supabase",
+        "Keyboard shortcuts",
+        "Installable PWA with reminders"
+      ],
+      "imageFallback": "Personal Task Manager"
+    },
+    {
+      "id": "task-manager-app",
+      "name": "Personal Task Manager - Mobile & Desktop App",
+      "category": "Mobile & Desktop",
+      "group": "Mobile & Desktop",
+      "summary": "An offline-capable task manager for Android and Windows with native reminders, sharing the same Supabase account and data as the web app.",
+      "description": "The Android and Windows editions of Personal Task Manager. The Android app is built with React Native and Expo, and the desktop app with Electron, React and Vite. Both use the same Supabase database as the web app.\n\nBoth offer My Day, Important, Planned, Calendar, lists with groups, subtasks, repeating tasks, progress tracking, a weekly report, Trash and JSON backup. Changes are applied immediately, queued on the device while offline and sent when the connection returns.\n\nThe Android app shows on-phone reminders and can use server push in installed builds. The Windows app stays in the system tray so reminders still fire after the window is closed, and email links for sign-up and password reset open it directly.",
+      "technologies": [
+        "React Native 0.88",
+        "Expo SDK 58",
+        "Electron 44",
+        "React",
+        "TypeScript 5",
+        "Vite 6",
+        "Tailwind CSS 4",
+        "TanStack Query 5",
+        "Supabase",
+        "Android APK (EAS Build)",
+        "Windows Installer (Electron Forge)"
+      ],
+      "images": [
+        "images/Freelance_Projects/Task_Manager_App/Windows/14-my-day-task-progress.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/03-important-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/04-planned-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/05-calendar-month-view.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/09-list-with-groups.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/13-task-progress-in-groups.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/06-task-details-panel.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/07-weekly-report.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/08-trash.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/10-my-day-light-theme.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/11-backup-and-cleanup.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/02-my-day-due-notification.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/12-sign-in.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/02-my-day-undo-delete.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/03-important-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/04-planned-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/05-calendar-month-view.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/06-calendar-week-view.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/08-list-with-groups.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/10-task-details.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/13-my-day-completed-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/07-menu.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/09-backup-and-cleanup-light.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/11-reminder-notification-banner.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/14-clear-completed-confirm.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/15-delete-completed-confirm.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/16-sign-in-expo-go.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/01-app-icon-on-phone.webp"
+      ],
+      "videos": [],
+      "links": [
+        {
+          "label": "Android APK",
+          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+        },
+        {
+          "label": "Windows EXE",
+          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+        },
+        {
+          "label": "Web App",
+          "url": "https://786riyaz.github.io/Personal_Task_Manager___React_JS/"
+        },
+        {
+          "label": "Android Source",
+          "url": "https://github.com/786riyaz/React_Native___Projects/tree/main/04_Personal_Task_Manager-Supabase-Firebase"
+        },
+        {
+          "label": "Windows Source",
+          "url": "https://github.com/786riyaz/Electron___Projects/tree/main/04_Personal_Task_Manager-Supabase-Firebase"
+        }
+      ],
+      "highlights": [
+        "Lists with task groups",
+        "Multiline tasks and subtasks",
+        "My Day, Important and Planned views",
+        "Calendar with week and month views",
+        "Daily, weekly and monthly repeat",
+        "Progress from 0 to 100% in steps of 10",
+        "\"Work on this now\" marker",
+        "Weekly completion report",
+        "Trash with 7-day restore and undo after delete",
+        "Offline changes queued and sent on reconnect",
+        "JSON backup export and import",
+        "Dark and light themes",
+        "Row-level security through Supabase",
+        "Android notifications with optional server push",
+        "Windows system tray reminders",
+        "Password reset opens the desktop app"
+      ],
+      "imageFallback": "Personal Task Manager"
     },
     {
       "id": "lms",
