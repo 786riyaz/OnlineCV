@@ -23,15 +23,15 @@ The pages load the JSON files with `fetch`, so serve the folder instead of openi
 ## Featured applications
 | Application | Web | Windows | Android |
 |---|---|---|---|
-| Personal Habit Tracker | [Open](https://habit-tracker-riyaz.vercel.app/tracker) | [Download](https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase) | [Download](https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase) |
-| Personal Task Manager | [Open](https://786riyaz.github.io/Personal_Task_Manager___React_JS/) | [Download](https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase) | [Download](https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase) |
+| Personal Habit Tracker | [Open](https://habit-tracker-riyaz.vercel.app/tracker) | [Download](https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1) | [Download](https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1) |
+| Personal Task Manager | [Open](https://786riyaz.github.io/Personal_Task_Manager___React_JS/) | [Download](https://github.com/786riyaz/Personal_Task_Manager___ElectronJS/releases/tag/v1.4.5) | [Download](https://github.com/786riyaz/Personal_Task_Manager___React_Native/releases/tag/v1.3.1) |
 
 The web, Windows and Android editions of each application share one Supabase account and data.
 
 <table>
 <tr>
 <td width="50%"><img src="images/Freelance_Projects/Habit_Tracker_Web/02-tracker-dark.webp" alt="Personal Habit Tracker web app" width="100%"><br><sub>Personal Habit Tracker</sub></td>
-<td width="50%"><img src="images/Freelance_Projects/Task_Manager_Web/01-my-day-dark.webp" alt="Personal Task Manager web app" width="100%"><br><sub>Personal Task Manager</sub></td>
+<td width="50%"><img src="images/Freelance_Projects/Task_Manager_Web/01-my-day.webp" alt="Personal Task Manager web app" width="100%"><br><sub>Personal Task Manager</sub></td>
 </tr>
 </table>
 

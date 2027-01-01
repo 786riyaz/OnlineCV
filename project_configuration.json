@@ -284,14 +284,18 @@
         "images/Freelance_Projects/Habit_Tracker_Web/07-setup-daily-purple.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/08-setup-weekly-purple.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/09-setup-edit-activity-purple.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/10-dashboard-notification-permission.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/01-sign-in.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/27-desktop-reminder-notification.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/15-app-todo.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/16-app-todo-add-task.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/17-app-todo-task-added.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/18-app-window-menu.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/19-app-tracker-past-date.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/20-app-get-app-menu.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/11-pwa-install-prompt.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/12-pwa-install-confirm.webp",
+        "images/Freelance_Projects/Habit_Tracker_Web/13-pwa-installing.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/14-pwa-installed.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/21-mobile-tracker.webp",
         "images/Freelance_Projects/Habit_Tracker_Web/22-mobile-tracker-past-date.webp",
@@ -312,11 +316,11 @@
         },
         {
           "label": "Windows App",
-          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1"
         },
         {
           "label": "Android APK",
-          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1"
         },
         {
           "label": "Source Code",
@@ -369,8 +373,14 @@
       ],
       "images": [
         "images/Freelance_Projects/Habit_Tracker_App/Windows/04-tracker-daily-activities.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/02-tracker-task-reminder.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/03-tracker-past-date-23-dec.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/05-tracker-past-date-22-dec.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/06-todo-all-tasks.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/07-todo-personal-category.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/08-todo-empty-category.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/19-todo-task-reminder.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/20-todo-add-task.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/09-dashboard-daily-summary.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/10-dashboard-weekly-tasks.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/11-month-view-daily.webp",
@@ -379,7 +389,7 @@
         "images/Freelance_Projects/Habit_Tracker_App/Windows/14-setup-weekly-activities.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/15-setup-edit-activity.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/16-get-app-menu-purple-theme.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/Windows/02-tracker-task-reminder.webp",
+        "images/Freelance_Projects/Habit_Tracker_App/Windows/17-reminders-enabled.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Windows/01-sign-in.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Android/02-tracker-dark.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Android/03-tracker-light.webp",
@@ -394,18 +404,17 @@
         "images/Freelance_Projects/Habit_Tracker_App/Android/12-menu.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Android/13-get-app.webp",
         "images/Freelance_Projects/Habit_Tracker_App/Android/14-notification-banner.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/Android/01-sign-in.webp",
-        "images/Freelance_Projects/Habit_Tracker_App/Android/16-app-icon.webp"
+        "images/Freelance_Projects/Habit_Tracker_App/Android/01-sign-in.webp"
       ],
       "videos": [],
       "links": [
         {
           "label": "Android APK (Cloud Sync)",
-          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Habit_Tracker_3_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___React_Native/releases/tag/v1.1.1"
         },
         {
           "label": "Windows EXE (Cloud Sync)",
-          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Habit_Tracker_3_SupaBase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS/releases/tag/v1.1.1"
         },
         {
           "label": "Web App",
@@ -421,11 +430,11 @@
         },
         {
           "label": "Android Source",
-          "url": "https://github.com/786riyaz/React_Native___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___React_Native"
         },
         {
           "label": "Windows Source",
-          "url": "https://github.com/786riyaz/Electron___Projects/tree/main/03_Personal_Habit_Tracker-Supabase-Firebase"
+          "url": "https://github.com/786riyaz/Personal_Habit_Tracker___ElectronJS"
         }
       ],
       "highlights": [
@@ -469,33 +478,47 @@
         "GitHub Pages (GitHub Actions)"
       ],
       "images": [
-        "images/Freelance_Projects/Task_Manager_Web/01-my-day-dark.webp",
-        "images/Freelance_Projects/Task_Manager_Web/09-my-day-light.webp",
-        "images/Freelance_Projects/Task_Manager_Web/02-important.webp",
-        "images/Freelance_Projects/Task_Manager_Web/03-planned.webp",
-        "images/Freelance_Projects/Task_Manager_Web/04-calendar-month.webp",
-        "images/Freelance_Projects/Task_Manager_Web/05-weekly-report.webp",
-        "images/Freelance_Projects/Task_Manager_Web/06-trash.webp",
-        "images/Freelance_Projects/Task_Manager_Web/07-list-with-groups.webp",
-        "images/Freelance_Projects/Task_Manager_Web/08-list-completed-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_Web/16-app-task-details.webp",
-        "images/Freelance_Projects/Task_Manager_Web/20-add-task-with-schedule.webp",
-        "images/Freelance_Projects/Task_Manager_Web/21-task-subtasks.webp",
-        "images/Freelance_Projects/Task_Manager_Web/22-working-on-now.webp",
-        "images/Freelance_Projects/Task_Manager_Web/19-delete-undo.webp",
-        "images/Freelance_Projects/Task_Manager_Web/10-backup-and-cleanup.webp",
-        "images/Freelance_Projects/Task_Manager_Web/15-app-my-day-light.webp",
-        "images/Freelance_Projects/Task_Manager_Web/17-notifications-enabled.webp",
-        "images/Freelance_Projects/Task_Manager_Web/23-reminder-notification.webp",
-        "images/Freelance_Projects/Task_Manager_Web/24-due-time-notification.webp",
-        "images/Freelance_Projects/Task_Manager_Web/31-first-run.webp",
-        "images/Freelance_Projects/Task_Manager_Web/32-sign-in.webp",
-        "images/Freelance_Projects/Task_Manager_Web/30-mobile-my-day.webp",
-        "images/Freelance_Projects/Task_Manager_Web/29-mobile-important.webp",
-        "images/Freelance_Projects/Task_Manager_Web/28-mobile-planned.webp",
-        "images/Freelance_Projects/Task_Manager_Web/26-mobile-calendar-month.webp",
-        "images/Freelance_Projects/Task_Manager_Web/27-mobile-calendar-week.webp",
-        "images/Freelance_Projects/Task_Manager_Web/25-mobile-menu.webp"
+        "images/Freelance_Projects/Task_Manager_Web/01-my-day.webp",
+        "images/Freelance_Projects/Task_Manager_Web/02-regular-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/03-important.webp",
+        "images/Freelance_Projects/Task_Manager_Web/04-planned.webp",
+        "images/Freelance_Projects/Task_Manager_Web/05-all-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/06-search.webp",
+        "images/Freelance_Projects/Task_Manager_Web/07-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_Web/08-calendar-week.webp",
+        "images/Freelance_Projects/Task_Manager_Web/09-weekly-report.webp",
+        "images/Freelance_Projects/Task_Manager_Web/10-streaks-and-history.webp",
+        "images/Freelance_Projects/Task_Manager_Web/11-list-groups-two-columns.webp",
+        "images/Freelance_Projects/Task_Manager_Web/12-list-groups-single-column.webp",
+        "images/Freelance_Projects/Task_Manager_Web/13-list-learning-groups.webp",
+        "images/Freelance_Projects/Task_Manager_Web/14-subtasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/15-priority-filter.webp",
+        "images/Freelance_Projects/Task_Manager_Web/16-trash.webp",
+        "images/Freelance_Projects/Task_Manager_Web/17-notification-due-time.webp",
+        "images/Freelance_Projects/Task_Manager_Web/18-notification-enabled.webp",
+        "images/Freelance_Projects/Task_Manager_Web/19-settings.webp",
+        "images/Freelance_Projects/Task_Manager_Web/20-get-app-menu.webp",
+        "images/Freelance_Projects/Task_Manager_Web/36-sign-in.webp",
+        "images/Freelance_Projects/Task_Manager_Web/37-pwa-install-prompt.webp",
+        "images/Freelance_Projects/Task_Manager_Web/38-pwa-install-confirm.webp",
+        "images/Freelance_Projects/Task_Manager_Web/39-pwa-installing.webp",
+        "images/Freelance_Projects/Task_Manager_Web/40-pwa-installed.webp",
+        "images/Freelance_Projects/Task_Manager_Web/41-pwa-uninstall.webp",
+        "images/Freelance_Projects/Task_Manager_Web/21-phone-my-day.webp",
+        "images/Freelance_Projects/Task_Manager_Web/22-phone-regular-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/23-phone-planned.webp",
+        "images/Freelance_Projects/Task_Manager_Web/24-phone-menu.webp",
+        "images/Freelance_Projects/Task_Manager_Web/25-phone-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_Web/26-phone-calendar-week.webp",
+        "images/Freelance_Projects/Task_Manager_Web/27-phone-new-task-schedule.webp",
+        "images/Freelance_Projects/Task_Manager_Web/28-phone-new-task-details.webp",
+        "images/Freelance_Projects/Task_Manager_Web/29-phone-subtasks.webp",
+        "images/Freelance_Projects/Task_Manager_Web/30-phone-list-groups.webp",
+        "images/Freelance_Projects/Task_Manager_Web/31-phone-weekly-report.webp",
+        "images/Freelance_Projects/Task_Manager_Web/32-phone-trash.webp",
+        "images/Freelance_Projects/Task_Manager_Web/33-phone-settings-dark.webp",
+        "images/Freelance_Projects/Task_Manager_Web/34-phone-settings-light.webp",
+        "images/Freelance_Projects/Task_Manager_Web/35-phone-get-app.webp"
       ],
       "videos": [],
       "links": [
@@ -505,11 +528,11 @@
         },
         {
           "label": "Windows App",
-          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___ElectronJS/releases/tag/v1.4.5"
         },
         {
           "label": "Android APK",
-          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___React_Native/releases/tag/v1.3.1"
         },
         {
           "label": "Source Code",
@@ -556,44 +579,56 @@
         "Windows Installer (Electron Forge)"
       ],
       "images": [
-        "images/Freelance_Projects/Task_Manager_App/Windows/14-my-day-task-progress.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/03-important-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/04-planned-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/05-calendar-month-view.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/09-list-with-groups.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/13-task-progress-in-groups.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/06-task-details-panel.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/01-my-day-two-columns-undo.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/02-my-day-single-column.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/03-important.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/04-planned.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/05-all-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/06-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/06-calendar-week.webp",
         "images/Freelance_Projects/Task_Manager_App/Windows/07-weekly-report.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/08-trash.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/10-my-day-light-theme.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/11-backup-and-cleanup.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/02-my-day-due-notification.webp",
-        "images/Freelance_Projects/Task_Manager_App/Windows/12-sign-in.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/02-my-day-undo-delete.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/03-important-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/04-planned-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/05-calendar-month-view.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/06-calendar-week-view.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/08-list-with-groups.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/10-task-details.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/13-my-day-completed-tasks.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/07-menu.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/09-backup-and-cleanup-light.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/11-reminder-notification-banner.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/14-clear-completed-confirm.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/15-delete-completed-confirm.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/16-sign-in-expo-go.webp",
-        "images/Freelance_Projects/Task_Manager_App/Android/01-app-icon-on-phone.webp"
+        "images/Freelance_Projects/Task_Manager_App/Windows/08-streaks-and-history.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/09-trash.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/10-list-work-groups.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/11-list-learning-two-columns.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/12-list-learning-single-column.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/13-notification-with-actions.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/14-settings.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/15-get-app-menu.webp",
+        "images/Freelance_Projects/Task_Manager_App/Windows/00-login-register-screen.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/04-my-day.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/05-regular-tasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/06-planned.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/07-important.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/08-calendar-month.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/09-calendar-week.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/10-search.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/11-filter.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/12-new-task-schedule.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/13-new-task-details.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/14-edit-task-schedule.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/15-edit-task-subtasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/16-browse.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/17-reorder-lists.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/18-list-groups-subtasks.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/19-more-options.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/20-weekly-report.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/21-streaks-and-history.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/22-trash.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/23-settings-dark.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/24-settings-light.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/25-get-app.webp",
+        "images/Freelance_Projects/Task_Manager_App/Android/02-sign-in.webp"
       ],
       "videos": [],
       "links": [
         {
           "label": "Android APK",
-          "url": "https://github.com/786riyaz/React_Native___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___React_Native/releases/tag/v1.3.1"
         },
         {
           "label": "Windows EXE",
-          "url": "https://github.com/786riyaz/Electron___Projects/releases/tag/Personal_Task_Manager_4_Supabase_FireBase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___ElectronJS/releases/tag/v1.4.5"
         },
         {
           "label": "Web App",
@@ -601,11 +636,11 @@
         },
         {
           "label": "Android Source",
-          "url": "https://github.com/786riyaz/React_Native___Projects/tree/main/04_Personal_Task_Manager-Supabase-Firebase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___React_Native"
         },
         {
           "label": "Windows Source",
-          "url": "https://github.com/786riyaz/Electron___Projects/tree/main/04_Personal_Task_Manager-Supabase-Firebase"
+          "url": "https://github.com/786riyaz/Personal_Task_Manager___ElectronJS"
         }
       ],
       "highlights": [
